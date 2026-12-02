@@ -6,6 +6,10 @@
 
 Explore an October chemical release in Toledo and a July wildfire-smoke episode over the Great Lakes in one Jupyter notebook. The guided exercises take **115 minutes**. The notebook compares preliminary EPA AirNow station readings with NASA and NOAA satellite observations, a GOES-based surface PM₂.₅ estimate, and NOAA smoke forecasts. All plotted times are local to Toledo.
 
+## Presentation: Reading the Air Over Toledo
+
+**[Download the interactive slides (ZIP, 38 MB)](https://github.com/alqamahsayeed12/AQ_Toledo_Ohio/releases/download/presentation-v1/Reading_the_Air_Over_Toledo.zip)**. Extract the ZIP and open `Reading_the_Air_Over_Toledo.html` in your browser. The 15-minute presentation includes both Toledo cases, satellite animations, and a 3-D smoke plume. The slides work offline without Python or a GitHub account.
+
 ## Before the workshop: download and set up
 
 1. **[Download the entire workshop ZIP](https://github.com/alqamahsayeed12/AQ_Toledo_Ohio/archive/refs/heads/main.zip)** (about 83 MB) and extract it. Do not download just the notebook: it needs the adjacent `assets` folder. No GitHub account or Git software is required.
