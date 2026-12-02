@@ -47,7 +47,7 @@
   {
     "file": "atlas_july_frames.zip",
     "source_file": "Prepared presentation map / see atlas_sources.json or workshop_basemap.json",
-    "sha256": "4283def8bb3b8ba2f247eb3bd82c0b00c117ccf27144ebd7236f7fd415e3b317"
+    "sha256": "2912808e18b37e95f64e5c09fe816c36868859a6bb349f619a3aa7fb10c48c96"
   },
   {
     "file": "atlas_oct15_imagery.zip",
@@ -57,7 +57,7 @@
   {
     "file": "atlas_sources.json",
     "source_file": "Prepared presentation map / see atlas_sources.json or workshop_basemap.json",
-    "sha256": "05eda8ea58ec00d6a6d63dd38ad99d049f799a9da565f028662de5345f5a73dd"
+    "sha256": "03f0cec8e4649ad566e1a794ba032e979f058e89e98af36afdeca02923f1a748"
   },
   {
     "file": "atlas_tempo.npz",
@@ -73,6 +73,16 @@
     "file": "workshop_basemap.json",
     "source_file": "Prepared presentation map / see atlas_sources.json or workshop_basemap.json",
     "sha256": "6ebf3bc8ab66e73275b8b8cd6c578fd5e1868d35ed1142956c6fac6f7524ca5e"
+  },
+  {
+    "file": "atlas_airnow_intervals.csv",
+    "source_file": "Prepared presentation map / see atlas_sources.json or workshop_basemap.json",
+    "sha256": "19c945386fa2ae7cbccadfb165fe5ad4de388165d66339b8b012b9af1a26954a"
+  },
+  {
+    "file": "atlas_airnow_three_hour.csv",
+    "source_file": "Prepared presentation map / see atlas_sources.json or workshop_basemap.json",
+    "sha256": "32a1672d2fa4485a49ed1da6c2b9139912bc11752378ab082bed7364aa79eaac"
   },
   {
     "file": "toledo_airport_metar.csv",
