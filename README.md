@@ -1,6 +1,6 @@
 # Toledo air quality workshop
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/alqamahsayeed12/AQ_Toledo_Ohio/blob/main/Incident_Data_Acquisition_2hr.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/alqamahsayeed12/AQ_Toledo_Ohio/blob/main/Incident_Data_Acquisition_2hr.ipynb) · **[View presentation](https://alqamahsayeed12.github.io/AQ_Toledo_Ohio/)**
 
 **Run in your browser:** Select **Open in Colab**, sign in to Google if prompted, then select **Run all**. The notebook downloads its workshop data automatically. No local Python installation or GitHub account is needed.
 
@@ -8,7 +8,7 @@ Explore an October chemical release in Toledo and a July wildfire-smoke episode 
 
 ## Presentation: Reading the Air Over Toledo
 
-**[View presentation](https://alqamahsayeed12.github.io/AQ_Toledo_Ohio/)** · [Download for offline use (ZIP, 38 MB)](https://github.com/alqamahsayeed12/AQ_Toledo_Ohio/releases/download/presentation-v1/Reading_the_Air_Over_Toledo.zip)
+[Download for offline use (ZIP, 38 MB)](https://github.com/alqamahsayeed12/AQ_Toledo_Ohio/releases/download/presentation-v1/Reading_the_Air_Over_Toledo.zip)
 
 Open the 15-minute presentation in your browser to explore both Toledo cases, the satellite animations, and the 3-D smoke plume. No sign-in is needed. For offline viewing, extract the ZIP and open `Reading_the_Air_Over_Toledo.html`.
 
