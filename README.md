@@ -1,5 +1,9 @@
 # Toledo air quality workshop
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/alqamahsayeed12/AQ_Toledo_Ohio/blob/main/Incident_Data_Acquisition_2hr.ipynb)
+
+**Run in your browser:** Select **Open in Colab**, sign in to Google if prompted, then select **Run all**. The notebook downloads its workshop data automatically. No local Python installation or GitHub account is needed.
+
 Explore an October chemical release in Toledo and a July wildfire-smoke episode over the Great Lakes in one Jupyter notebook. The guided exercises take **115 minutes**. The notebook compares preliminary EPA AirNow station readings with NASA and NOAA satellite observations, a GOES-based surface PM₂.₅ estimate, and NOAA smoke forecasts. All plotted times are local to Toledo.
 
 ## Before the workshop: download and set up
@@ -36,8 +40,6 @@ In the JupyterLab browser window, open **[Incident_Data_Acquisition_2hr.ipynb](I
 **No API keys are needed for either path.** The optional authenticated NASA granule download and original NOAA GRIB extension have extra requirements: install `earthaccess` for Earthdata or `cfgrib` and `eccodes` for GRIB in the same environment if doing those extensions. Leave them off for the timed session.
 
 The notebook saves figures, tables and a source manifest in `workshop_outputs/`, plus `incident_workshop_results.zip` beside the notebook. For the July case, `workshop_outputs/july_download_audit.json` records which providers supplied originals and which used bundled subsets.
-
-No local Python installation? [Open the notebook in Google Colab](https://colab.research.google.com/github/alqamahsayeed12/AQ_Toledo_Ohio/blob/main/Incident_Data_Acquisition_2hr.ipynb). That option requires internet and a Google session; its setup cell retrieves the bundled assets.
 
 ## What the two cases show
 
