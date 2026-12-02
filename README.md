@@ -8,7 +8,7 @@ Explore an October chemical release in Toledo and a July wildfire-smoke episode 
 
 ## Presentation: Reading the Air Over Toledo
 
-[Download for offline use (ZIP, 38 MB)](https://github.com/alqamahsayeed12/AQ_Toledo_Ohio/releases/download/presentation-v1/Reading_the_Air_Over_Toledo.zip)
+[Download for offline use (ZIP, 38 MB)](https://github.com/alqamahsayeed12/AQ_Toledo_Ohio/releases/download/presentation-v2/Reading_the_Air_Over_Toledo.zip)
 
 Open the 15-minute presentation in your browser to explore both Toledo cases, the satellite animations, and the 3-D smoke plume. No sign-in is needed. For offline viewing, extract the ZIP and open `Reading_the_Air_Over_Toledo.html`.
 
@@ -49,7 +49,7 @@ The notebook saves figures, tables and a source manifest in `workshop_outputs/`,
 
 ## What the two cases show
 
-- **October 20–22, 2026:** examine particles and ozone at the Erie monitor alongside airport winds, GOES thermal imagery, VIIRS night lights and TEMPO daylight retrievals. A particle monitor does not measure glycidyl methacrylate vapor.
+- **October 20–22, 2026:** a tank at MC Tank Terminal released glycidyl methacrylate (GMA) on October 20. Compare hourly PM₂.₅ at Erie with NOAA’s forecast for the same averaging interval. Erie is about 8 km south-southwest of the facility address. Its particle monitor does not measure GMA vapor. The exercise also examines airport winds, GOES thermal imagery, VIIRS night lights and next-day TEMPO observations.
 - **July 16–18, 2026:** compare GOES aerosol optical depth, a retrospective run of the GOES-DNN surface PM₂.₅ model, and one fresh 24-hour HRRR smoke forecast per day with Erie PM₂.₅. Keep station quality flags and missing satellite retrievals visible. A column aerosol measurement, smoke-only forecast and point observation of total PM₂.₅ are different quantities.
 
 The `assets/` folder includes offline geography, source catalogs, teaching subsets and selected model outputs. Source URLs and attribution are retained in the notebook and in `assets/july_sources.json` and `assets/atlas_sources.json`. The workshop does not include model weights, credentials, or access to restricted operational services. It is an educational analysis, not exposure or emergency-response guidance.
