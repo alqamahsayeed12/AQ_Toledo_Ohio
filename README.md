@@ -1,6 +1,6 @@
 # Toledo air quality workshop
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/alqamahsayeed12/AQ_Toledo_Ohio/blob/main/Incident_Data_Acquisition_2hr.ipynb) · **[View presentation](https://alqamahsayeed12.github.io/AQ_Toledo_Ohio/)**
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/alqamahsayeed12/AQ_Toledo_Ohio/blob/main/Incident_Data_Acquisition_2hr.ipynb) [![View presentation](.github/badges/view-presentation.svg)](https://alqamahsayeed12.github.io/AQ_Toledo_Ohio/)
 
 **Run in your browser:** Select **Open in Colab**, sign in to Google if prompted, then select **Run all**. The notebook downloads its workshop data automatically. No local Python installation or GitHub account is needed.
 
