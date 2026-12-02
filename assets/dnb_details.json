@@ -1,0 +1,143 @@
+{
+  "panels": [
+    {
+      "panel": "A",
+      "night": "before",
+      "granule_start_utc": "2026-10-20T06:44:56Z",
+      "granule_start_EDT": "2026-10-20T02:44:56",
+      "nearest_radiance": 67.68436122683852,
+      "nearest_distance_km": 0.16332782725216072,
+      "nearest_QF1": 0,
+      "mean_2km": 36.29060010077658,
+      "median_2km": 27.929633716894386,
+      "max_2km": 115.85104431333093,
+      "valid_grid_cells_2km": 22,
+      "total_grid_cells_2km": 22,
+      "source": "SVDNB_j01_d20261020_t0644564_e0646209_b46222_c20261020072741330000_oebc_ops.h5",
+      "SatelliteZenithAngle": 58.32769012451172,
+      "LunarZenithAngle": 101.96602630615234,
+      "SolarZenithAngle": 143.28871154785156,
+      "moon_illumination_fraction_mean": 64.67628479003906,
+      "cloud_mask_file": "JRR-CloudMask_v3r2_j01_s202610200644564_e202610200646209_c202610200730006.nc",
+      "confident_clear_fraction_2km_disk": 0.18829113924050633,
+      "quality_and_clear_fraction_2km_disk": 0.18829113924050633,
+      "accepted_2km_cell_disk_area_fraction": 0.0,
+      "cloud_class_counts_in_disk": {
+        "0": 238,
+        "1": 933,
+        "2": 93,
+        "3": 0
+      },
+      "common_area_mean": null
+    },
+    {
+      "panel": "B",
+      "night": "incident",
+      "granule_start_utc": "2026-10-21T06:26:01Z",
+      "granule_start_EDT": "2026-10-21T02:26:01",
+      "nearest_radiance": 59.46101921949776,
+      "nearest_distance_km": 0.6947341765509218,
+      "nearest_QF1": 0,
+      "mean_2km": 60.331992412055904,
+      "median_2km": 59.46101921949776,
+      "max_2km": 95.10937104550976,
+      "valid_grid_cells_2km": 22,
+      "total_grid_cells_2km": 22,
+      "source": "SVDNB_j01_d20261021_t0626013_e0627241_b46236_c20261021070907300000_oebc_ops.h5",
+      "SatelliteZenithAngle": 68.34408569335938,
+      "LunarZenithAngle": 87.72388458251953,
+      "SolarZenithAngle": 145.5793914794922,
+      "moon_illumination_fraction_mean": 73.62083435058594,
+      "cloud_mask_file": "JRR-CloudMask_v3r2_j01_s202610210626013_e202610210627241_c202610210711396.nc",
+      "confident_clear_fraction_2km_disk": 0.0,
+      "quality_and_clear_fraction_2km_disk": 0.0,
+      "accepted_2km_cell_disk_area_fraction": 0.0,
+      "cloud_class_counts_in_disk": {
+        "0": 0,
+        "1": 0,
+        "2": 247,
+        "3": 1017
+      },
+      "common_area_mean": null
+    },
+    {
+      "panel": "C",
+      "night": "before",
+      "granule_start_utc": "2026-10-20T08:25:56Z",
+      "granule_start_EDT": "2026-10-20T04:25:56",
+      "nearest_radiance": 28.5197643279389,
+      "nearest_distance_km": 0.18588628031812152,
+      "nearest_QF1": 0,
+      "mean_2km": 45.41356325337244,
+      "median_2km": 38.03599213370035,
+      "max_2km": 124.09147132075304,
+      "valid_grid_cells_2km": 22,
+      "total_grid_cells_2km": 22,
+      "source": "SVDNB_j01_d20261020_t0825565_e0827192_b46223_c20261020090725032000_oebc_ops.h5",
+      "SatelliteZenithAngle": 55.91255569458008,
+      "LunarZenithAngle": 119.68392944335938,
+      "SolarZenithAngle": 128.4552764892578,
+      "moon_illumination_fraction_mean": 65.3374252319336,
+      "cloud_mask_file": "JRR-CloudMask_v3r2_j01_s202610200825565_e202610200827192_c202610200910410.nc",
+      "confident_clear_fraction_2km_disk": 0.03322784810126582,
+      "quality_and_clear_fraction_2km_disk": 0.03322784810126582,
+      "accepted_2km_cell_disk_area_fraction": 0.0,
+      "cloud_class_counts_in_disk": {
+        "0": 42,
+        "1": 1222,
+        "2": 0,
+        "3": 0
+      },
+      "common_area_mean": null
+    },
+    {
+      "panel": "D",
+      "night": "incident",
+      "granule_start_utc": "2026-10-21T08:07:01Z",
+      "granule_start_EDT": "2026-10-21T04:07:01",
+      "nearest_radiance": 42.246625753250555,
+      "nearest_distance_km": 0.35836253205519136,
+      "nearest_QF1": 0,
+      "mean_2km": 35.39655130618319,
+      "median_2km": 31.72885243429846,
+      "max_2km": 96.46189624845647,
+      "valid_grid_cells_2km": 22,
+      "total_grid_cells_2km": 22,
+      "source": "SVDNB_j01_d20261021_t0807014_e0808242_b46237_c20261021084929119000_oebc_ops.h5",
+      "SatelliteZenithAngle": 40.833683013916016,
+      "LunarZenithAngle": 105.23345184326172,
+      "SolarZenithAngle": 131.830078125,
+      "moon_illumination_fraction_mean": 74.24457550048828,
+      "cloud_mask_file": "JRR-CloudMask_v3r2_j01_s202610210807014_e202610210808242_c202610210854122.nc",
+      "confident_clear_fraction_2km_disk": 0.06408227848101265,
+      "quality_and_clear_fraction_2km_disk": 0.06408227848101265,
+      "accepted_2km_cell_disk_area_fraction": 0.0,
+      "cloud_class_counts_in_disk": {
+        "0": 81,
+        "1": 1040,
+        "2": 143,
+        "3": 0
+      },
+      "common_area_mean": null
+    }
+  ],
+  "common_all_four_disk_area_fraction": 0.0,
+  "pairwise_comparisons": [
+    {
+      "panels": "A \u2192 B",
+      "common_disk_area_fraction": 0.0,
+      "before_mean": null,
+      "after_mean": null,
+      "percent_change": null
+    },
+    {
+      "panels": "C \u2192 D",
+      "common_disk_area_fraction": 0.0,
+      "before_mean": null,
+      "after_mean": null,
+      "percent_change": null
+    }
+  ],
+  "method": "Common 2-km square cells in local azimuthal equidistant projection; nearest-neighbor radiance area averaging evaluated at 100-m quadrature points. DNB QF1==0 and positive finite radiance required. NOAA Enterprise CloudMask==0 (clear) only; uncertain/cloudy excluded. Maximum nearest mapping distance 1.5km for both datasets. Coarse cell retained only when every quadrature point is confidently clear and >=90% has valid radiance. Circle statistics use coarse-cell means weighted by cell/circle overlap. At least 50% common circle area required to report a change.",
+  "limitations": "Common spatial averaging support is not an exact instrument PSF match. DNB sampling remains nominally ~750m across scan. No lunar or angular normalization; cloud mask is not perfect. 100-m quadrature points are not independent observations. Replaces unscreened 66% brightening estimate for interpretation."
+}

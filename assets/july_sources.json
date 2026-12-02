@@ -1,0 +1,1184 @@
+{
+  "july_goes_dnn_toledo.nc": {
+    "product": "Regional retrospective run of the operational GOES-DNN model; not a Navigator archive export.",
+    "field": "pm25gwr_dnn_com_ensemble",
+    "paper": "https://doi.org/10.1029/2024EA004012",
+    "operational_display": "https://www.airnowtech.org/navigator/",
+    "commit": "2e90302dced52475c4af859ead5c6e6a141ad578",
+    "model_files": [
+      {
+        "file": "v6_bbox2_relu_final_0000_0360_relu_best_dnn1.h5",
+        "sha256": "034f996ba80ada6053e3a8edeb45f3d3b0318d6602dfb4d501baba34be400867"
+      },
+      {
+        "file": "v6_bbox2_relu_final_0000_0720_relu_best_dnn1.h5",
+        "sha256": "db233131f754c4693b52ae48c5e0bb9dbcd78a29af2c6564f7f8c40411d81513"
+      },
+      {
+        "file": "v6_bbox2_relu_final_0000_1080_relu_best_dnn1.h5",
+        "sha256": "bae0f01d0b2c2455b05858784b0f308b0cd8af175dddc697ff5a0ced53a2f10d"
+      },
+      {
+        "file": "v6_bbox2_relu_final_0000_1440_relu_best_dnn1.h5",
+        "sha256": "1bfa871311f6d637ec786633220b15dfa159327f54dceb6367d6b18b444bc793"
+      },
+      {
+        "file": "v6_bbox2_relu_final_0354_0000_relu_best_dnn1.h5",
+        "sha256": "debb2f8ce4bf4cdafe122de01db71fbfc08f1acec66505710b106fd37f0e215e"
+      },
+      {
+        "file": "v6_bbox2_relu_final_0354_0360_relu_best_dnn1.h5",
+        "sha256": "520716fc35978e1185c791ff56c883aab29293c92dc30e07efe9021252df042f"
+      },
+      {
+        "file": "v6_bbox2_relu_final_0354_0720_relu_best_dnn1.h5",
+        "sha256": "089b32f94f56dc38f20a8266f25a302c9d6d0685df1256133247b8c2e236b27c"
+      },
+      {
+        "file": "v6_bbox2_relu_final_0354_1080_relu_best_dnn1.h5",
+        "sha256": "c2557efbd601dcce9eb959eef99c9a87b27ff308a22efee34d33480eead8ec27"
+      },
+      {
+        "file": "v6_bbox2_relu_final_0354_1440_relu_best_dnn1.h5",
+        "sha256": "c2557efbd601dcce9eb959eef99c9a87b27ff308a22efee34d33480eead8ec27"
+      },
+      {
+        "file": "v6_bbox2_relu_final_0708_0000_relu_best_dnn1.h5",
+        "sha256": "6dbba98367ffa2e1a6d0a6c1f0b47aba2f1c3b2c29bcc09013b734bd0c70487a"
+      },
+      {
+        "file": "v6_bbox2_relu_final_0708_0360_relu_best_dnn1.h5",
+        "sha256": "b87599e91c3ed65e2837970b617f15a38bac5c9873bec40e21da4a986bec6fce"
+      },
+      {
+        "file": "v6_bbox2_relu_final_0708_0720_relu_best_dnn1.h5",
+        "sha256": "5982f3121c9400367321a2c3a4b9f7a7845558c8f66852244060cefccbf2871c"
+      },
+      {
+        "file": "v6_bbox2_relu_final_0708_1080_relu_best_dnn1.h5",
+        "sha256": "c2557efbd601dcce9eb959eef99c9a87b27ff308a22efee34d33480eead8ec27"
+      },
+      {
+        "file": "v6_bbox2_relu_final_0708_1440_relu_best_dnn1.h5",
+        "sha256": "c2557efbd601dcce9eb959eef99c9a87b27ff308a22efee34d33480eead8ec27"
+      },
+      {
+        "file": "v6_bbox2_relu_final__dnn_ensemble_v1_4.h5",
+        "sha256": "b36febcec51fd6591ebf481636f2629aa05cd2fd4d0c33736e9fc4c5c5386e81"
+      }
+    ],
+    "inputs": [
+      {
+        "hour_utc": "2026-07-16T13:00:00+00:00",
+        "file": "goes_dnn_regional_2026071613.nc",
+        "sha256": "82ca61d81c75f24aa210bc6ea62cdbb8e884655fa022ed4125c7aff9d63a9d64"
+      },
+      {
+        "hour_utc": "2026-07-16T14:00:00+00:00",
+        "file": "goes_dnn_regional_2026071614.nc",
+        "sha256": "6f982f11d0dac6d4828d954ee79534a4fee10825d864a9188e3d6f7a1b63df9e"
+      },
+      {
+        "hour_utc": "2026-07-16T15:00:00+00:00",
+        "file": "goes_dnn_regional_2026071615.nc",
+        "sha256": "a13e4749bdd6c1f7b1c8c6876680b3f3f484f2be6ec45513a8cfa26b84c065e0"
+      },
+      {
+        "hour_utc": "2026-07-16T16:00:00+00:00",
+        "file": "goes_dnn_regional_2026071616.nc",
+        "sha256": "12785786e7b89d22a25ae217cf1b3ee50dcee72255c5e16219c83cb89609686c"
+      },
+      {
+        "hour_utc": "2026-07-16T17:00:00+00:00",
+        "file": "goes_dnn_regional_2026071617.nc",
+        "sha256": "01c65945043b49b77f16b6eb001a2d2f1265719434b034942365a7c9cae997c2"
+      },
+      {
+        "hour_utc": "2026-07-16T18:00:00+00:00",
+        "file": "goes_dnn_regional_2026071618.nc",
+        "sha256": "b144c0a781c9301697ea9a0184bdfe5e7090d8dfcd20c11b8a3351802c4bea49"
+      },
+      {
+        "hour_utc": "2026-07-16T19:00:00+00:00",
+        "file": "goes_dnn_regional_2026071619.nc",
+        "sha256": "aea283f6d382313024267f606dba5cc9a3360b82a0a55c75f4305db900b977ba"
+      },
+      {
+        "hour_utc": "2026-07-16T20:00:00+00:00",
+        "file": "goes_dnn_regional_2026071620.nc",
+        "sha256": "3dedff4ff94bef2f11d0ae7e5748436562a435399a765296eace5ebaafe4f3c2"
+      },
+      {
+        "hour_utc": "2026-07-16T21:00:00+00:00",
+        "file": "goes_dnn_regional_2026071621.nc",
+        "sha256": "1ac99fd3eb5aa932aa0b7ab5e3783d8e49eab574ce392301e79f2f4dfc2f50e5"
+      },
+      {
+        "hour_utc": "2026-07-16T22:00:00+00:00",
+        "file": "goes_dnn_regional_2026071622.nc",
+        "sha256": "0922b60f6116f7290d291aaa53c7e11d206f1140f9dfdbb0404eb1f0d06b8343"
+      },
+      {
+        "hour_utc": "2026-07-16T23:00:00+00:00",
+        "file": "goes_dnn_regional_2026071623.nc",
+        "sha256": "f585a240726b1ccb88da29e0c4b22e271f9cf368e2a032e15f341660923a09f3"
+      },
+      {
+        "hour_utc": "2026-07-17T00:00:00+00:00",
+        "file": "goes_dnn_regional_2026071700.nc",
+        "sha256": "35adb3439ae3f920da61ea77dd486d024c1d128d798da9c270962fc7b14a382e"
+      },
+      {
+        "hour_utc": "2026-07-17T01:00:00+00:00",
+        "file": "goes_dnn_regional_2026071701.nc",
+        "sha256": "bcadba3fa07ce814eaef84321eaa4fee8c1a9bfcbdb92ae6708cd429f325378b"
+      },
+      {
+        "hour_utc": "2026-07-17T02:00:00+00:00",
+        "file": "goes_dnn_regional_2026071702.nc",
+        "sha256": "9273956829bf0573157b8bba392acc9d635d80181fef2fe9b3099cfeadb6d310"
+      },
+      {
+        "hour_utc": "2026-07-17T13:00:00+00:00",
+        "file": "goes_dnn_regional_2026071713.nc",
+        "sha256": "f10f5ece06efe5b63befa3c5d9057e949b500fb9807aac515f47742d07b057f6"
+      },
+      {
+        "hour_utc": "2026-07-17T14:00:00+00:00",
+        "file": "goes_dnn_regional_2026071714.nc",
+        "sha256": "13d6408b3d97f5d954d3d0ecf86b3b08f7b0a6c1c4c714bbca579090e0e4ab6f"
+      },
+      {
+        "hour_utc": "2026-07-17T15:00:00+00:00",
+        "file": "goes_dnn_regional_2026071715.nc",
+        "sha256": "6b66a435f5a86df1a7994df4d19317adb5b1ea2ba8e973653d5c03aec5d37424"
+      },
+      {
+        "hour_utc": "2026-07-17T16:00:00+00:00",
+        "file": "goes_dnn_regional_2026071716.nc",
+        "sha256": "b9964c4e0eee138588e1e0bc0ab252c518cd78e8c568e9137fb98b923c7b1ad4"
+      },
+      {
+        "hour_utc": "2026-07-17T17:00:00+00:00",
+        "file": "goes_dnn_regional_2026071717.nc",
+        "sha256": "4c8f6c782305b7af36082e4836b3c227fc633b54b8bc382fd2daac8fab1be93e"
+      },
+      {
+        "hour_utc": "2026-07-17T18:00:00+00:00",
+        "file": "goes_dnn_regional_2026071718.nc",
+        "sha256": "d6be20b632f594b55955025e4feee1442b78b4109a82f9a05b0a85e5dcdb5816"
+      },
+      {
+        "hour_utc": "2026-07-17T19:00:00+00:00",
+        "file": "goes_dnn_regional_2026071719.nc",
+        "sha256": "5eaa4f62952271c8a7c9dcd45db3d1946dd0c7fea07045be573f819dc71dd87a"
+      },
+      {
+        "hour_utc": "2026-07-17T20:00:00+00:00",
+        "file": "goes_dnn_regional_2026071720.nc",
+        "sha256": "61eb4b5d08f6e2d0d15ee90ef9d5186f31e007fb347022a45a022cb45fa007e0"
+      },
+      {
+        "hour_utc": "2026-07-17T21:00:00+00:00",
+        "file": "goes_dnn_regional_2026071721.nc",
+        "sha256": "0bcb713198d0fa4906188fc331dd5efe7c6de3a44ddf2e743e087d7ebc36d8e4"
+      },
+      {
+        "hour_utc": "2026-07-17T22:00:00+00:00",
+        "file": "goes_dnn_regional_2026071722.nc",
+        "sha256": "ead54e4c48effd41b563f5de0e622cc8d8e75d19d6c7c3a5500c83c6ffa342ca"
+      },
+      {
+        "hour_utc": "2026-07-17T23:00:00+00:00",
+        "file": "goes_dnn_regional_2026071723.nc",
+        "sha256": "56b8deec9ac69769580d123143dc41c93842e62b0eb2de1cd81fb757a9dfc41a"
+      },
+      {
+        "hour_utc": "2026-07-18T00:00:00+00:00",
+        "file": "goes_dnn_regional_2026071800.nc",
+        "sha256": "fa3ddc7b15bcc6720e7e9c07b10ee84e70bf199eadeba75a3020a04e873611d1"
+      },
+      {
+        "hour_utc": "2026-07-18T01:00:00+00:00",
+        "file": "goes_dnn_regional_2026071801.nc",
+        "sha256": "62acac5d097e9770d1fe271b8411aa35e9d1606d63a456177f4a93eb1260d37c"
+      },
+      {
+        "hour_utc": "2026-07-18T02:00:00+00:00",
+        "file": "goes_dnn_regional_2026071802.nc",
+        "sha256": "450f3edf97ec7cdcdf9bfff7c0a52e34ee5bed116e169a0f3d03de8b135981e0"
+      },
+      {
+        "hour_utc": "2026-07-18T13:00:00+00:00",
+        "file": "goes_dnn_regional_2026071813.nc",
+        "sha256": "c976b0bd253f7087d25fe67aeb544a7ffa15abfca80262402d1d86247045a009"
+      },
+      {
+        "hour_utc": "2026-07-18T14:00:00+00:00",
+        "file": "goes_dnn_regional_2026071814.nc",
+        "sha256": "40d26b405382314c4cff3ca671923b523dcfe0f19bbdecc18bba654efa0f928f"
+      },
+      {
+        "hour_utc": "2026-07-18T15:00:00+00:00",
+        "file": "goes_dnn_regional_2026071815.nc",
+        "sha256": "a88937ecf06389a644a78204c5b678066e7eeebc2bbdfd720cb503f828b88a02"
+      },
+      {
+        "hour_utc": "2026-07-18T16:00:00+00:00",
+        "file": "goes_dnn_regional_2026071816.nc",
+        "sha256": "b7bc575bcc33daaeded6373dbba5334c3453389fffc1e4689dc41c2d66ce2cab"
+      },
+      {
+        "hour_utc": "2026-07-18T17:00:00+00:00",
+        "file": "goes_dnn_regional_2026071817.nc",
+        "sha256": "a0afa837301e73981d436e496f8c7ac56b1466588e5b86f38e940fbe7de85c35"
+      },
+      {
+        "hour_utc": "2026-07-18T18:00:00+00:00",
+        "file": "goes_dnn_regional_2026071818.nc",
+        "sha256": "066665d0f95d56fd7e7e7fff5a81efe6f02cfe534fe222f8db70601a9123bbc2"
+      },
+      {
+        "hour_utc": "2026-07-18T19:00:00+00:00",
+        "file": "goes_dnn_regional_2026071819.nc",
+        "sha256": "b586603a98e1bd8a8aed962df854fcad011928eb7f3100763ad9bfc92fb43f0b"
+      },
+      {
+        "hour_utc": "2026-07-18T20:00:00+00:00",
+        "file": "goes_dnn_regional_2026071820.nc",
+        "sha256": "29ab6295d7f7108cc4aa55066f0829551741c01e9c78f487573edc0cdc92c21d"
+      },
+      {
+        "hour_utc": "2026-07-18T21:00:00+00:00",
+        "file": "goes_dnn_regional_2026071821.nc",
+        "sha256": "7f397f5dfa975a0a1bd3444c10f35c02ac1fdc5dcd140e3e50af717b48a71e92"
+      },
+      {
+        "hour_utc": "2026-07-18T22:00:00+00:00",
+        "file": "goes_dnn_regional_2026071822.nc",
+        "sha256": "9d0a28ed6385d47ea98f008666ce48a536504b997dd42aaedf4973b3d9e432d6"
+      },
+      {
+        "hour_utc": "2026-07-18T23:00:00+00:00",
+        "file": "goes_dnn_regional_2026071823.nc",
+        "sha256": "65c540e49ba899a1d1ef3b0b29bd149a023a3f64b94391bb01739fbb77b1c543"
+      }
+    ],
+    "processing": "Native grid; no interpolation. Screen 3x3 neighborhoods with finite AOD outside [-0.05,5] or input PM outside [0,1000].",
+    "sha256": "cf723f2ac67badebf70fc27d21ac9742f62d75343989ff8a8fe9391aa842b8fe"
+  },
+  "july_hrrr_toledo_72h.nc": {
+    "product": "Toledo subset of three archived 00 UTC HRRR forecasts. f01\u2013f24, near-surface smoke only.",
+    "inputs": [
+      {
+        "source_netCDF": "Lucas_Smoke_20260716_18/forecasts/HRRR_smoke_20260716_00z.nc",
+        "archive": "s3://hrrrzarr/sfc/20260716/20260716_00z_fcst.zarr/8m_above_ground/MASSDEN/",
+        "cycle_UTC": "2026-07-16T00:00:00+00:00"
+      },
+      {
+        "source_netCDF": "Lucas_Smoke_20260716_18/forecasts/HRRR_smoke_20260717_00z.nc",
+        "archive": "s3://hrrrzarr/sfc/20260717/20260717_00z_fcst.zarr/8m_above_ground/MASSDEN/",
+        "cycle_UTC": "2026-07-17T00:00:00+00:00"
+      },
+      {
+        "source_netCDF": "Lucas_Smoke_20260716_18/forecasts/HRRR_smoke_20260718_00z.nc",
+        "archive": "s3://hrrrzarr/sfc/20260718/20260718_00z_fcst.zarr/8m_above_ground/MASSDEN/",
+        "cycle_UTC": "2026-07-18T00:00:00+00:00"
+      }
+    ],
+    "sha256": "05e6fa5335ca90c78ff26d87edf24be5b5c96b45fe1d6e1592a77467c49e08e7"
+  },
+  "hrrr_conus_display_72h.nc": {
+    "product": "Full HRRR CONUS 8-m smoke forecast display, sampled every fourth grid point (~12 km); native Toledo grid used separately for station matching.",
+    "inputs": [
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260716/conus/hrrr.t00z.wrfsfcf01.grib2",
+        "index_line": "76:51416725:d=2026071600:MASSDEN:8 m above ground:1 hour fcst:",
+        "byte_range": [
+          51416725,
+          52036690
+        ],
+        "sha256": "7d5d74014b04c3189217ac0322044ca66a3a5f1fe00cccec240197d5da156531",
+        "cycle": "20260716",
+        "lead": 1
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260716/conus/hrrr.t00z.wrfsfcf02.grib2",
+        "index_line": "76:51043018:d=2026071600:MASSDEN:8 m above ground:2 hour fcst:",
+        "byte_range": [
+          51043018,
+          51818751
+        ],
+        "sha256": "cd304e40d24332a36c5f91857aee3feda9d5f4e49a4df5a21d26d51f770c1124",
+        "cycle": "20260716",
+        "lead": 2
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260716/conus/hrrr.t00z.wrfsfcf03.grib2",
+        "index_line": "76:50643531:d=2026071600:MASSDEN:8 m above ground:3 hour fcst:",
+        "byte_range": [
+          50643531,
+          51427854
+        ],
+        "sha256": "22adee75bee19cb6aa8683f65190d4024fd5c61ed561a54dc04b0dc7f0ae5e51",
+        "cycle": "20260716",
+        "lead": 3
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260716/conus/hrrr.t00z.wrfsfcf04.grib2",
+        "index_line": "76:50591056:d=2026071600:MASSDEN:8 m above ground:4 hour fcst:",
+        "byte_range": [
+          50591056,
+          51371342
+        ],
+        "sha256": "e084dfe16e89826039e14788321e7b56382d4c67012ba639531557781fd3782d",
+        "cycle": "20260716",
+        "lead": 4
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260716/conus/hrrr.t00z.wrfsfcf05.grib2",
+        "index_line": "76:49932472:d=2026071600:MASSDEN:8 m above ground:5 hour fcst:",
+        "byte_range": [
+          49932472,
+          50720425
+        ],
+        "sha256": "14b6bef06c9d86f25aab338bd132d36d27b6a1152e468f54dd4b6a574a6441e9",
+        "cycle": "20260716",
+        "lead": 5
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260716/conus/hrrr.t00z.wrfsfcf06.grib2",
+        "index_line": "76:50292161:d=2026071600:MASSDEN:8 m above ground:6 hour fcst:",
+        "byte_range": [
+          50292161,
+          51088066
+        ],
+        "sha256": "f483673ab9223cb80d3cb736a2048d5b6aecc87ac259562d30e0e3c15be804dd",
+        "cycle": "20260716",
+        "lead": 6
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260716/conus/hrrr.t00z.wrfsfcf07.grib2",
+        "index_line": "76:49728183:d=2026071600:MASSDEN:8 m above ground:7 hour fcst:",
+        "byte_range": [
+          49728183,
+          50681068
+        ],
+        "sha256": "62f8af31c7734ab4ae5c49c23b4fdc07b16da1980a2bfa8b0d1d5c3935674650",
+        "cycle": "20260716",
+        "lead": 7
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260716/conus/hrrr.t00z.wrfsfcf08.grib2",
+        "index_line": "76:48553968:d=2026071600:MASSDEN:8 m above ground:8 hour fcst:",
+        "byte_range": [
+          48553968,
+          49513553
+        ],
+        "sha256": "06b0cf2c889f3eabfd7d4a0d4944f20bc00965a56731f29cc69a2c5cc6c0586b",
+        "cycle": "20260716",
+        "lead": 8
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260716/conus/hrrr.t00z.wrfsfcf09.grib2",
+        "index_line": "76:49781572:d=2026071600:MASSDEN:8 m above ground:9 hour fcst:",
+        "byte_range": [
+          49781572,
+          50599429
+        ],
+        "sha256": "88d3a8ae37b4361f07a015b9d08d61db3cfe1e226bebdbfe34a694943231391d",
+        "cycle": "20260716",
+        "lead": 9
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260716/conus/hrrr.t00z.wrfsfcf10.grib2",
+        "index_line": "76:50156944:d=2026071600:MASSDEN:8 m above ground:10 hour fcst:",
+        "byte_range": [
+          50156944,
+          50981116
+        ],
+        "sha256": "29a90ac031e3a1946b2a78202501e66f44288a5f0fe149c3b8db45f10980f6fc",
+        "cycle": "20260716",
+        "lead": 10
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260716/conus/hrrr.t00z.wrfsfcf11.grib2",
+        "index_line": "76:49981537:d=2026071600:MASSDEN:8 m above ground:11 hour fcst:",
+        "byte_range": [
+          49981537,
+          50819090
+        ],
+        "sha256": "a7ae54d370a352496e24fa91eb6698ac557b621abfc58a4a33123eef4d64a69b",
+        "cycle": "20260716",
+        "lead": 11
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260716/conus/hrrr.t00z.wrfsfcf12.grib2",
+        "index_line": "76:48929318:d=2026071600:MASSDEN:8 m above ground:12 hour fcst:",
+        "byte_range": [
+          48929318,
+          49751070
+        ],
+        "sha256": "d75ce246a3e1d19ef3a378634e8a907dfbb5c128011ca2fbaff0b28b9270007c",
+        "cycle": "20260716",
+        "lead": 12
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260716/conus/hrrr.t00z.wrfsfcf13.grib2",
+        "index_line": "76:48812832:d=2026071600:MASSDEN:8 m above ground:13 hour fcst:",
+        "byte_range": [
+          48812832,
+          49621825
+        ],
+        "sha256": "84937f4aff259030014d3f759ab45166a23b982db5f62a8722386ff774fd0cd9",
+        "cycle": "20260716",
+        "lead": 13
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260716/conus/hrrr.t00z.wrfsfcf14.grib2",
+        "index_line": "76:49734508:d=2026071600:MASSDEN:8 m above ground:14 hour fcst:",
+        "byte_range": [
+          49734508,
+          50526841
+        ],
+        "sha256": "306cae7bb285383df43f50ed065d044244abcb43f7888d20e433ec5e8badbab5",
+        "cycle": "20260716",
+        "lead": 14
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260716/conus/hrrr.t00z.wrfsfcf15.grib2",
+        "index_line": "76:49962909:d=2026071600:MASSDEN:8 m above ground:15 hour fcst:",
+        "byte_range": [
+          49962909,
+          50738013
+        ],
+        "sha256": "c34533c9cce4c12cfe90c74944bf3ab71208b94ae727a054cc0a49b58942ad91",
+        "cycle": "20260716",
+        "lead": 15
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260716/conus/hrrr.t00z.wrfsfcf16.grib2",
+        "index_line": "76:50265710:d=2026071600:MASSDEN:8 m above ground:16 hour fcst:",
+        "byte_range": [
+          50265710,
+          50892946
+        ],
+        "sha256": "a0ecc5ffcc014523086121fcea348e5146dbfe0851067f481d15bc1a991bdb95",
+        "cycle": "20260716",
+        "lead": 16
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260716/conus/hrrr.t00z.wrfsfcf17.grib2",
+        "index_line": "76:50937165:d=2026071600:MASSDEN:8 m above ground:17 hour fcst:",
+        "byte_range": [
+          50937165,
+          51561239
+        ],
+        "sha256": "df6d460f5ca924a29153dda75ab1e73e37de2db810d8cdbb8ce823ff782bc347",
+        "cycle": "20260716",
+        "lead": 17
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260716/conus/hrrr.t00z.wrfsfcf18.grib2",
+        "index_line": "76:51690233:d=2026071600:MASSDEN:8 m above ground:18 hour fcst:",
+        "byte_range": [
+          51690233,
+          52310593
+        ],
+        "sha256": "86216bd822a1a3ca7e75a7c1a81d390b9b80647e64900006df3a728c1d787939",
+        "cycle": "20260716",
+        "lead": 18
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260716/conus/hrrr.t00z.wrfsfcf19.grib2",
+        "index_line": "76:52843156:d=2026071600:MASSDEN:8 m above ground:19 hour fcst:",
+        "byte_range": [
+          52843156,
+          53471315
+        ],
+        "sha256": "f20a352e959b45ee97d51338770cbd333bc10639dc8932ba7c77f733826cc5ea",
+        "cycle": "20260716",
+        "lead": 19
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260716/conus/hrrr.t00z.wrfsfcf20.grib2",
+        "index_line": "76:53875353:d=2026071600:MASSDEN:8 m above ground:20 hour fcst:",
+        "byte_range": [
+          53875353,
+          54501947
+        ],
+        "sha256": "1ee74d8b837477e36a65327df803af2454589db259008f56696197eaf15d060e",
+        "cycle": "20260716",
+        "lead": 20
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260716/conus/hrrr.t00z.wrfsfcf21.grib2",
+        "index_line": "76:55189079:d=2026071600:MASSDEN:8 m above ground:21 hour fcst:",
+        "byte_range": [
+          55189079,
+          55812147
+        ],
+        "sha256": "69bc0a12c724db8d789dc405ef04df2e26f6b142169c4c4a16ba7e2fb08eed74",
+        "cycle": "20260716",
+        "lead": 21
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260716/conus/hrrr.t00z.wrfsfcf22.grib2",
+        "index_line": "76:55933728:d=2026071600:MASSDEN:8 m above ground:22 hour fcst:",
+        "byte_range": [
+          55933728,
+          56550223
+        ],
+        "sha256": "deeb26ad438599764039ccdee2479c7876f99c6fdcc40b53811cead10ff9dca3",
+        "cycle": "20260716",
+        "lead": 22
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260716/conus/hrrr.t00z.wrfsfcf23.grib2",
+        "index_line": "76:55967669:d=2026071600:MASSDEN:8 m above ground:23 hour fcst:",
+        "byte_range": [
+          55967669,
+          56568988
+        ],
+        "sha256": "05eac912966259dd17fd0e58762f50236f67607b06075cfbb499f60c894c9288",
+        "cycle": "20260716",
+        "lead": 23
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260716/conus/hrrr.t00z.wrfsfcf24.grib2",
+        "index_line": "76:55829661:d=2026071600:MASSDEN:8 m above ground:24 hour fcst:",
+        "byte_range": [
+          55829661,
+          56423962
+        ],
+        "sha256": "fa71af8781f924a86b2029e41a420c31851765f5cb5e165804921f162328f03c",
+        "cycle": "20260716",
+        "lead": 24
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260717/conus/hrrr.t00z.wrfsfcf01.grib2",
+        "index_line": "76:52322306:d=2026071700:MASSDEN:8 m above ground:1 hour fcst:",
+        "byte_range": [
+          52322306,
+          52930712
+        ],
+        "sha256": "d70d3e67db0a12f7c5e8298b56b54614e0cae87132df23824aa2aa28034392c3",
+        "cycle": "20260717",
+        "lead": 1
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260717/conus/hrrr.t00z.wrfsfcf02.grib2",
+        "index_line": "76:51730587:d=2026071700:MASSDEN:8 m above ground:2 hour fcst:",
+        "byte_range": [
+          51730587,
+          52339725
+        ],
+        "sha256": "5e336387090a6b764ffac89e8342b40e392aaf747cf3a4e59e03c218517b8ca2",
+        "cycle": "20260717",
+        "lead": 2
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260717/conus/hrrr.t00z.wrfsfcf03.grib2",
+        "index_line": "76:51072951:d=2026071700:MASSDEN:8 m above ground:3 hour fcst:",
+        "byte_range": [
+          51072951,
+          51820716
+        ],
+        "sha256": "fcca533f8ed63e94c72b348805e54bab3844d037b57c501f70fd8f227cb03c14",
+        "cycle": "20260717",
+        "lead": 3
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260717/conus/hrrr.t00z.wrfsfcf04.grib2",
+        "index_line": "76:50901887:d=2026071700:MASSDEN:8 m above ground:4 hour fcst:",
+        "byte_range": [
+          50901887,
+          51656036
+        ],
+        "sha256": "85ad5bf008b236e3254e0bc837b83f98447802b54b47cce1aa51ef03a49f9f5f",
+        "cycle": "20260717",
+        "lead": 4
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260717/conus/hrrr.t00z.wrfsfcf05.grib2",
+        "index_line": "76:50619778:d=2026071700:MASSDEN:8 m above ground:5 hour fcst:",
+        "byte_range": [
+          50619778,
+          51517496
+        ],
+        "sha256": "af95c42c4af6d368a3facef66e7c1ae8dba063425b155ff2cc59926a0f8f2d99",
+        "cycle": "20260717",
+        "lead": 5
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260717/conus/hrrr.t00z.wrfsfcf06.grib2",
+        "index_line": "76:50606940:d=2026071700:MASSDEN:8 m above ground:6 hour fcst:",
+        "byte_range": [
+          50606940,
+          51372380
+        ],
+        "sha256": "b88c19569a7514ef1a2d1f009950e83d5762c267ae69c002a1bfa44ef2774fee",
+        "cycle": "20260717",
+        "lead": 6
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260717/conus/hrrr.t00z.wrfsfcf07.grib2",
+        "index_line": "76:50464167:d=2026071700:MASSDEN:8 m above ground:7 hour fcst:",
+        "byte_range": [
+          50464167,
+          51247029
+        ],
+        "sha256": "52b9f9dd0a7800126251dea4eaaf60b9b50860f502fe8982c9ea53aa5c1c073f",
+        "cycle": "20260717",
+        "lead": 7
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260717/conus/hrrr.t00z.wrfsfcf08.grib2",
+        "index_line": "76:50502657:d=2026071700:MASSDEN:8 m above ground:8 hour fcst:",
+        "byte_range": [
+          50502657,
+          51275583
+        ],
+        "sha256": "54b4439793da33de3f77c9fd9a652f2b1c178ac2e05905009bcf8aa0e33bfe40",
+        "cycle": "20260717",
+        "lead": 8
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260717/conus/hrrr.t00z.wrfsfcf09.grib2",
+        "index_line": "76:50508351:d=2026071700:MASSDEN:8 m above ground:9 hour fcst:",
+        "byte_range": [
+          50508351,
+          51283558
+        ],
+        "sha256": "e2f7b5e1846972e1c0936546aabc470ddd869434920f346efe312e5a31caf54a",
+        "cycle": "20260717",
+        "lead": 9
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260717/conus/hrrr.t00z.wrfsfcf10.grib2",
+        "index_line": "76:50743021:d=2026071700:MASSDEN:8 m above ground:10 hour fcst:",
+        "byte_range": [
+          50743021,
+          51520068
+        ],
+        "sha256": "6c20665a2d8e39b838c23dfda540cc89b491b13e9e9d09390c6a499f047372de",
+        "cycle": "20260717",
+        "lead": 10
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260717/conus/hrrr.t00z.wrfsfcf11.grib2",
+        "index_line": "76:50483234:d=2026071700:MASSDEN:8 m above ground:11 hour fcst:",
+        "byte_range": [
+          50483234,
+          51249220
+        ],
+        "sha256": "055c2eb588df49d7d6f151d58d7607c9795bd74c29ea6f3f2a0af246541d9441",
+        "cycle": "20260717",
+        "lead": 11
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260717/conus/hrrr.t00z.wrfsfcf12.grib2",
+        "index_line": "76:50560162:d=2026071700:MASSDEN:8 m above ground:12 hour fcst:",
+        "byte_range": [
+          50560162,
+          51495733
+        ],
+        "sha256": "049d7c75087b85beb0fd6e81bd5248cff2ba560d675ca1fb0a43d57767595b4f",
+        "cycle": "20260717",
+        "lead": 12
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260717/conus/hrrr.t00z.wrfsfcf13.grib2",
+        "index_line": "76:50405372:d=2026071700:MASSDEN:8 m above ground:13 hour fcst:",
+        "byte_range": [
+          50405372,
+          51310579
+        ],
+        "sha256": "451c9592cc862bdc645e332e93b0279e165b06dee0e1d7901fc2a2735671f65a",
+        "cycle": "20260717",
+        "lead": 13
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260717/conus/hrrr.t00z.wrfsfcf14.grib2",
+        "index_line": "76:50502594:d=2026071700:MASSDEN:8 m above ground:14 hour fcst:",
+        "byte_range": [
+          50502594,
+          51394890
+        ],
+        "sha256": "0c5111dd1c7208feda0b725865c976142f0310480a387862a970721acda7d290",
+        "cycle": "20260717",
+        "lead": 14
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260717/conus/hrrr.t00z.wrfsfcf15.grib2",
+        "index_line": "76:50802283:d=2026071700:MASSDEN:8 m above ground:15 hour fcst:",
+        "byte_range": [
+          50802283,
+          51690871
+        ],
+        "sha256": "0e9ce4dbcea0527e0901b6e219ce08b4bb4f9fa8432cf5084c2355b4e10e4c98",
+        "cycle": "20260717",
+        "lead": 15
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260717/conus/hrrr.t00z.wrfsfcf16.grib2",
+        "index_line": "76:51256669:d=2026071700:MASSDEN:8 m above ground:16 hour fcst:",
+        "byte_range": [
+          51256669,
+          52004153
+        ],
+        "sha256": "e67cb88dc7b15a15a2accc7e95f04932d459526f1c9fc7bceb4eff9d103266d7",
+        "cycle": "20260717",
+        "lead": 16
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260717/conus/hrrr.t00z.wrfsfcf17.grib2",
+        "index_line": "76:51675598:d=2026071700:MASSDEN:8 m above ground:17 hour fcst:",
+        "byte_range": [
+          51675598,
+          52416319
+        ],
+        "sha256": "803476a6b7b28768e6fea379fa939fbd598860df3b1e05617f43e315eb7982a8",
+        "cycle": "20260717",
+        "lead": 17
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260717/conus/hrrr.t00z.wrfsfcf18.grib2",
+        "index_line": "76:52594385:d=2026071700:MASSDEN:8 m above ground:18 hour fcst:",
+        "byte_range": [
+          52594385,
+          53346372
+        ],
+        "sha256": "392e111cd077b811a0290b2c93338b713114b676408a6d3d38ba1e85d57a1e31",
+        "cycle": "20260717",
+        "lead": 18
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260717/conus/hrrr.t00z.wrfsfcf19.grib2",
+        "index_line": "76:53905915:d=2026071700:MASSDEN:8 m above ground:19 hour fcst:",
+        "byte_range": [
+          53905915,
+          54505787
+        ],
+        "sha256": "47bcb9d716eab6cad1524bf901514d79148dbf37c6f6ad096405f449ee0b8646",
+        "cycle": "20260717",
+        "lead": 19
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260717/conus/hrrr.t00z.wrfsfcf20.grib2",
+        "index_line": "76:55005453:d=2026071700:MASSDEN:8 m above ground:20 hour fcst:",
+        "byte_range": [
+          55005453,
+          55606922
+        ],
+        "sha256": "d13e07bc174b25c24ed2606a21c584836e12286bfcc3d5d1ad8e6c0aa76be15b",
+        "cycle": "20260717",
+        "lead": 20
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260717/conus/hrrr.t00z.wrfsfcf21.grib2",
+        "index_line": "76:56149346:d=2026071700:MASSDEN:8 m above ground:21 hour fcst:",
+        "byte_range": [
+          56149346,
+          56748712
+        ],
+        "sha256": "f122e9ddf1bbdb793a351c5a589e006b0e3babd23c9ff180641212d10805d2f9",
+        "cycle": "20260717",
+        "lead": 21
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260717/conus/hrrr.t00z.wrfsfcf22.grib2",
+        "index_line": "76:56306708:d=2026071700:MASSDEN:8 m above ground:22 hour fcst:",
+        "byte_range": [
+          56306708,
+          56901912
+        ],
+        "sha256": "1cc0fa63810ad294907cb099bc4c57de1a98e3994001549d37934259418d743c",
+        "cycle": "20260717",
+        "lead": 22
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260717/conus/hrrr.t00z.wrfsfcf23.grib2",
+        "index_line": "76:56628987:d=2026071700:MASSDEN:8 m above ground:23 hour fcst:",
+        "byte_range": [
+          56628987,
+          57207910
+        ],
+        "sha256": "a7723e2b34f5c96027ac1b500be0b9945e8f467ac7279e9f9d6fe13f65ab9f0a",
+        "cycle": "20260717",
+        "lead": 23
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260717/conus/hrrr.t00z.wrfsfcf24.grib2",
+        "index_line": "76:56389444:d=2026071700:MASSDEN:8 m above ground:24 hour fcst:",
+        "byte_range": [
+          56389444,
+          56962618
+        ],
+        "sha256": "2f74f7bd0313e88bab6595b9c868314fcaaabecfb3d2f0595b74aa02aa78c414",
+        "cycle": "20260717",
+        "lead": 24
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260718/conus/hrrr.t00z.wrfsfcf01.grib2",
+        "index_line": "76:51582807:d=2026071800:MASSDEN:8 m above ground:1 hour fcst:",
+        "byte_range": [
+          51582807,
+          52318929
+        ],
+        "sha256": "9fb83728b8d483552be610ca1eb14b0c360db8c73a5f9f12d04566af78db4032",
+        "cycle": "20260718",
+        "lead": 1
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260718/conus/hrrr.t00z.wrfsfcf02.grib2",
+        "index_line": "76:50046875:d=2026071800:MASSDEN:8 m above ground:2 hour fcst:",
+        "byte_range": [
+          50046875,
+          50788127
+        ],
+        "sha256": "f92abe1032bdcfe2b0afa37b8057cc314759a32e0c6c0d7c836fe0bfab2a5d10",
+        "cycle": "20260718",
+        "lead": 2
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260718/conus/hrrr.t00z.wrfsfcf03.grib2",
+        "index_line": "76:50857285:d=2026071800:MASSDEN:8 m above ground:3 hour fcst:",
+        "byte_range": [
+          50857285,
+          51591589
+        ],
+        "sha256": "db97fdc7e2b440de252eef12745f285cb87dca0f6205eff9d1a15a70ff045ffd",
+        "cycle": "20260718",
+        "lead": 3
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260718/conus/hrrr.t00z.wrfsfcf04.grib2",
+        "index_line": "76:49984535:d=2026071800:MASSDEN:8 m above ground:4 hour fcst:",
+        "byte_range": [
+          49984535,
+          50864579
+        ],
+        "sha256": "9ce696ea162e845aaf2da7430afa7a25e429abf51a297b15404fc71491bef72e",
+        "cycle": "20260718",
+        "lead": 4
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260718/conus/hrrr.t00z.wrfsfcf05.grib2",
+        "index_line": "76:49729942:d=2026071800:MASSDEN:8 m above ground:5 hour fcst:",
+        "byte_range": [
+          49729942,
+          50786585
+        ],
+        "sha256": "1a7bde0d546f043f63e542dab975d24b1b15dd22a3b07a7c400d91afbc68da83",
+        "cycle": "20260718",
+        "lead": 5
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260718/conus/hrrr.t00z.wrfsfcf06.grib2",
+        "index_line": "76:51111497:d=2026071800:MASSDEN:8 m above ground:6 hour fcst:",
+        "byte_range": [
+          51111497,
+          52177784
+        ],
+        "sha256": "bb99ae91ecb47228216433e715215976f113c9cabaee7dfab0cf59ba82094e0d",
+        "cycle": "20260718",
+        "lead": 6
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260718/conus/hrrr.t00z.wrfsfcf07.grib2",
+        "index_line": "76:51146753:d=2026071800:MASSDEN:8 m above ground:7 hour fcst:",
+        "byte_range": [
+          51146753,
+          52222377
+        ],
+        "sha256": "9cf059ea5c753082bec91f3e36fe3e1a2a3cc11982344cf630b2a13170193ed3",
+        "cycle": "20260718",
+        "lead": 7
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260718/conus/hrrr.t00z.wrfsfcf08.grib2",
+        "index_line": "76:51032293:d=2026071800:MASSDEN:8 m above ground:8 hour fcst:",
+        "byte_range": [
+          51032293,
+          52100807
+        ],
+        "sha256": "3da81829d81a2669caf6c023e5d974e9b6034bbdc5360e3d233197fd278d935f",
+        "cycle": "20260718",
+        "lead": 8
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260718/conus/hrrr.t00z.wrfsfcf09.grib2",
+        "index_line": "76:51023252:d=2026071800:MASSDEN:8 m above ground:9 hour fcst:",
+        "byte_range": [
+          51023252,
+          52112181
+        ],
+        "sha256": "adcccec2485ffa1ca50d93223a5b429d7896b73f27813d2f3a7971c74e41f751",
+        "cycle": "20260718",
+        "lead": 9
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260718/conus/hrrr.t00z.wrfsfcf10.grib2",
+        "index_line": "76:51482624:d=2026071800:MASSDEN:8 m above ground:10 hour fcst:",
+        "byte_range": [
+          51482624,
+          52577633
+        ],
+        "sha256": "2f92d52dc7994cedf465251f10823eeb12f221963d8fa9180eacd1e0ad3be2b0",
+        "cycle": "20260718",
+        "lead": 10
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260718/conus/hrrr.t00z.wrfsfcf11.grib2",
+        "index_line": "76:51538133:d=2026071800:MASSDEN:8 m above ground:11 hour fcst:",
+        "byte_range": [
+          51538133,
+          52637038
+        ],
+        "sha256": "fc975f77d1d5b037d1a1abcaa92b965db5a6dcd6f6d97b7d615daf5a32575dd3",
+        "cycle": "20260718",
+        "lead": 11
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260718/conus/hrrr.t00z.wrfsfcf12.grib2",
+        "index_line": "76:51746202:d=2026071800:MASSDEN:8 m above ground:12 hour fcst:",
+        "byte_range": [
+          51746202,
+          52841129
+        ],
+        "sha256": "a6569a4717e159c22023f669ab380e47d85abe7e10b2d227759794a00dbe75f6",
+        "cycle": "20260718",
+        "lead": 12
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260718/conus/hrrr.t00z.wrfsfcf13.grib2",
+        "index_line": "76:50784778:d=2026071800:MASSDEN:8 m above ground:13 hour fcst:",
+        "byte_range": [
+          50784778,
+          51700573
+        ],
+        "sha256": "8751a6f8fca46bfbb39053ab7234f956acd2602e7b03dc063572fa1db585ebb7",
+        "cycle": "20260718",
+        "lead": 13
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260718/conus/hrrr.t00z.wrfsfcf14.grib2",
+        "index_line": "76:51994405:d=2026071800:MASSDEN:8 m above ground:14 hour fcst:",
+        "byte_range": [
+          51994405,
+          52894857
+        ],
+        "sha256": "ae92900c96997f7eeceeb8017dde57274d34c3fe1a7fa57fdb128bdf5587f649",
+        "cycle": "20260718",
+        "lead": 14
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260718/conus/hrrr.t00z.wrfsfcf15.grib2",
+        "index_line": "76:51142382:d=2026071800:MASSDEN:8 m above ground:15 hour fcst:",
+        "byte_range": [
+          51142382,
+          52023158
+        ],
+        "sha256": "1e3a7319299a9cf96c337f4388379d70167ba0582aa49a04d0e30439dd357b9f",
+        "cycle": "20260718",
+        "lead": 15
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260718/conus/hrrr.t00z.wrfsfcf16.grib2",
+        "index_line": "76:52334968:d=2026071800:MASSDEN:8 m above ground:16 hour fcst:",
+        "byte_range": [
+          52334968,
+          53203354
+        ],
+        "sha256": "3f0d2978a9fe3c02ade55cfcb4fb309e94e3c47d945ecfc3cfc4d5ca0423f4b1",
+        "cycle": "20260718",
+        "lead": 16
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260718/conus/hrrr.t00z.wrfsfcf17.grib2",
+        "index_line": "76:52896869:d=2026071800:MASSDEN:8 m above ground:17 hour fcst:",
+        "byte_range": [
+          52896869,
+          53759104
+        ],
+        "sha256": "88ce2e421107170ab24aacc0b6b0658aea565bb0a184f00fdf083d6a8af7be7c",
+        "cycle": "20260718",
+        "lead": 17
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260718/conus/hrrr.t00z.wrfsfcf18.grib2",
+        "index_line": "76:52223281:d=2026071800:MASSDEN:8 m above ground:18 hour fcst:",
+        "byte_range": [
+          52223281,
+          53083885
+        ],
+        "sha256": "3c13d87ce4511cd745a25d397d6b5498263539cab730011df0803518ce48873e",
+        "cycle": "20260718",
+        "lead": 18
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260718/conus/hrrr.t00z.wrfsfcf19.grib2",
+        "index_line": "76:53107120:d=2026071800:MASSDEN:8 m above ground:19 hour fcst:",
+        "byte_range": [
+          53107120,
+          53980791
+        ],
+        "sha256": "41d04388000dca5b22c898175b550f03611a3a7fce5da170204f2b7e4bd6e26d",
+        "cycle": "20260718",
+        "lead": 19
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260718/conus/hrrr.t00z.wrfsfcf20.grib2",
+        "index_line": "76:55133703:d=2026071800:MASSDEN:8 m above ground:20 hour fcst:",
+        "byte_range": [
+          55133703,
+          55856625
+        ],
+        "sha256": "aa2b72be369ce04c5065d4d6881d959ff110aa3cf72aec26bc8480730a41342b",
+        "cycle": "20260718",
+        "lead": 20
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260718/conus/hrrr.t00z.wrfsfcf21.grib2",
+        "index_line": "76:55319157:d=2026071800:MASSDEN:8 m above ground:21 hour fcst:",
+        "byte_range": [
+          55319157,
+          56038377
+        ],
+        "sha256": "29498ed763e13a12507b4c5d004755fdaa355065b74a048e2a6fab01b3fa7877",
+        "cycle": "20260718",
+        "lead": 21
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260718/conus/hrrr.t00z.wrfsfcf22.grib2",
+        "index_line": "76:57454907:d=2026071800:MASSDEN:8 m above ground:22 hour fcst:",
+        "byte_range": [
+          57454907,
+          58168950
+        ],
+        "sha256": "b48f164839f43878e838fb6df9be6fcb8a018e3925293f6bdd7dfa1936760c46",
+        "cycle": "20260718",
+        "lead": 22
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260718/conus/hrrr.t00z.wrfsfcf23.grib2",
+        "index_line": "76:57750185:d=2026071800:MASSDEN:8 m above ground:23 hour fcst:",
+        "byte_range": [
+          57750185,
+          58458451
+        ],
+        "sha256": "64c4eb5f703f7e8e7297f5cbf20ae2b82001871bed5196f74f77f74e53b5e99c",
+        "cycle": "20260718",
+        "lead": 23
+      },
+      {
+        "url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260718/conus/hrrr.t00z.wrfsfcf24.grib2",
+        "index_line": "76:57759201:d=2026071800:MASSDEN:8 m above ground:24 hour fcst:",
+        "byte_range": [
+          57759201,
+          58460512
+        ],
+        "sha256": "ab6b4eac673861ace13147835466a676611d7fb2d64a25a2ed0ae56091cb78e0",
+        "cycle": "20260718",
+        "lead": 24
+      }
+    ],
+    "sha256": "b3451ca86b676847085ae5fea64928f247fdb663d58641bfaf0c7fd418e3b782"
+  },
+  "july_erie_pm25.csv": {
+    "inputs": [
+      {
+        "url": "https://files.airnowtech.org/airnow/2026/20260715/yesterday_pmfine.obs",
+        "bytes": 1445365,
+        "sha256": "ba3b470929fda180bc88285216de636fe8d7031b74fe2ebf13784f4ab8800f0e",
+        "local_file": "20260715_yesterday_pmfine.obs"
+      },
+      {
+        "url": "https://files.airnowtech.org/airnow/2026/20260716/yesterday_pmfine.obs",
+        "bytes": 1447434,
+        "sha256": "76d65db0c88140ddd2f9c09fee13d62fbbb46c38d576515e8ff38d13a2ceda7d",
+        "local_file": "20260716_yesterday_pmfine.obs"
+      },
+      {
+        "url": "https://files.airnowtech.org/airnow/2026/20260717/yesterday_pmfine.obs",
+        "bytes": 1443178,
+        "sha256": "6200d2d99c3fde2989b84aa2c22872eb38dcf3d71ab63bf4b09a74498e21c12a",
+        "local_file": "20260717_yesterday_pmfine.obs"
+      },
+      {
+        "url": "https://files.airnowtech.org/airnow/2026/20260718/yesterday_pmfine.obs",
+        "bytes": 1440373,
+        "sha256": "5c4df33e29b4f36866c18974d58d67d5995586754404abe4f229c9d871ed3bfb",
+        "local_file": "20260718_yesterday_pmfine.obs"
+      }
+    ],
+    "product": "AirNow yesterday_pmfine.obs; Erie; hour-ending local standard time converted to UTC. Missing sentinel concentrations masked; all original hourly flags retained.",
+    "source": "https://files.airnowtech.org/airnow/",
+    "archive_pattern": "YYYY/YYYYMMDD/yesterday_pmfine.obs; observation date from bundle START_DTG, not inferred from filename",
+    "sha256": "c016787e11169dc1a642284b6a150c5924c1b0dc5bf5d923f44563f7e6db52ae"
+  },
+  "july_goes_aod.nc": {
+    "product": "NOAA STAR GOES-East hourly composite ABI aerosol optical depth; abi_aod_ge only, native grid, no PM model",
+    "inputs": [
+      {
+        "utc_hour": "2026071618",
+        "source": "https://www.star.nesdis.noaa.gov/pub/smcd/hzhang/GOES/pm25gwr/20260716/pm25_gwr_aod_exp50_2026071618.nc",
+        "field": "abi_aod_ge"
+      },
+      {
+        "utc_hour": "2026071619",
+        "source": "https://www.star.nesdis.noaa.gov/pub/smcd/hzhang/GOES/pm25gwr/20260716/pm25_gwr_aod_exp50_2026071619.nc",
+        "field": "abi_aod_ge"
+      },
+      {
+        "utc_hour": "2026071620",
+        "source": "https://www.star.nesdis.noaa.gov/pub/smcd/hzhang/GOES/pm25gwr/20260716/pm25_gwr_aod_exp50_2026071620.nc",
+        "field": "abi_aod_ge"
+      },
+      {
+        "utc_hour": "2026071718",
+        "source": "https://www.star.nesdis.noaa.gov/pub/smcd/hzhang/GOES/pm25gwr/20260717/pm25_gwr_aod_exp50_2026071718.nc",
+        "field": "abi_aod_ge"
+      },
+      {
+        "utc_hour": "2026071719",
+        "source": "https://www.star.nesdis.noaa.gov/pub/smcd/hzhang/GOES/pm25gwr/20260717/pm25_gwr_aod_exp50_2026071719.nc",
+        "field": "abi_aod_ge"
+      },
+      {
+        "utc_hour": "2026071720",
+        "source": "https://www.star.nesdis.noaa.gov/pub/smcd/hzhang/GOES/pm25gwr/20260717/pm25_gwr_aod_exp50_2026071720.nc",
+        "field": "abi_aod_ge"
+      },
+      {
+        "utc_hour": "2026071818",
+        "source": "https://www.star.nesdis.noaa.gov/pub/smcd/hzhang/GOES/pm25gwr/20260718/pm25_gwr_aod_exp50_2026071818.nc",
+        "field": "abi_aod_ge"
+      },
+      {
+        "utc_hour": "2026071819",
+        "source": "https://www.star.nesdis.noaa.gov/pub/smcd/hzhang/GOES/pm25gwr/20260718/pm25_gwr_aod_exp50_2026071819.nc",
+        "field": "abi_aod_ge"
+      },
+      {
+        "utc_hour": "2026071820",
+        "source": "https://www.star.nesdis.noaa.gov/pub/smcd/hzhang/GOES/pm25gwr/20260718/pm25_gwr_aod_exp50_2026071820.nc",
+        "field": "abi_aod_ge"
+      }
+    ],
+    "sha256": "a8de4b516ec428cb07ac1998b7f284c0f72d7125fc485f2dc89cfb61570995d4"
+  },
+  "july17_viirs_truecolor.jpg": {
+    "key": "greatlakes",
+    "source": "https://worldview.earthdata.nasa.gov/?v=-94.5,40,-75,50.5&t=2026-07-17&l=VIIRS_NOAA20_CorrectedReflectance_TrueColor",
+    "asset": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&SRS=EPSG%3A4326&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&FORMAT=image%2Fjpeg&TIME=2026-07-17&BBOX=-94.5%2C40%2C-75%2C50.5&WIDTH=1500&HEIGHT=1060",
+    "credit": "NOAA-20 VIIRS / NASA EOSDIS GIBS",
+    "sha256": "52ca31b1392dc825aa20b79a2c3f59556b531c054dc0073b0677bd4f550d16af"
+  },
+  "july_lucas_county.geojson": {
+    "source_file": "Lucas_Smoke_20260716_18/lucas_county_boundary.geojson",
+    "product": "Lucas County outline used in case maps",
+    "sha256": "ddc0f39738d788b5a0d63645f6d08c64ed50755c06812a34301810270e79c16a"
+  }
+}
