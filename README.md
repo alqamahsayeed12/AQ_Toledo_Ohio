@@ -8,7 +8,9 @@ Explore an October chemical release in Toledo and a July wildfire-smoke episode 
 
 ## Presentation: Reading the Air Over Toledo
 
-**[Download the interactive slides (ZIP, 38 MB)](https://github.com/alqamahsayeed12/AQ_Toledo_Ohio/releases/download/presentation-v1/Reading_the_Air_Over_Toledo.zip)**. Extract the ZIP and open `Reading_the_Air_Over_Toledo.html` in your browser. The 15-minute presentation includes both Toledo cases, satellite animations, and a 3-D smoke plume. The slides work offline without Python or a GitHub account.
+**[View presentation](https://alqamahsayeed12.github.io/AQ_Toledo_Ohio/)** · [Download for offline use (ZIP, 38 MB)](https://github.com/alqamahsayeed12/AQ_Toledo_Ohio/releases/download/presentation-v1/Reading_the_Air_Over_Toledo.zip)
+
+Open the 15-minute presentation in your browser to explore both Toledo cases, the satellite animations, and the 3-D smoke plume. No sign-in is needed. For offline viewing, extract the ZIP and open `Reading_the_Air_Over_Toledo.html`.
 
 ## Before the workshop: download and set up
 
