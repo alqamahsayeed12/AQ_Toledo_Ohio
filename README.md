@@ -38,6 +38,8 @@ py -3.11 -m venv .venv
 
 In the JupyterLab browser window, open **[Incident_Data_Acquisition_2hr.ipynb](Incident_Data_Acquisition_2hr.ipynb)**. Use the Python 3 kernel and run each cell in order with **Shift+Enter**. To run the complete exercise at once, choose **Run → Run All Cells**. The preview on github.com is for reading only.
 
+To execute on **GitHub’s own runner**, maintainers (or participants in their own fork with Actions enabled) can open [Run workshop notebook](https://github.com/alqamahsayeed12/AQ_Toledo_Ohio/actions/workflows/run-notebook.yml), select **Run workflow**, and choose `auto` or `offline`. After it finishes, open the run and download **toledo-workshop-results** under **Artifacts** while signed in. Extract it and open `Workshop_Executed.html` to read the output, or `Workshop_Executed.ipynb` to inspect the cells. The artifact is kept for 30 days.
+
 | To do this | Choose this setting in Step 1 |
 | --- | --- |
 | Practice downloading the July AirNow, GOES and HRRR data | Leave `WORKSHOP_DATA_MODE = "auto"`. The notebook tries each archive and identifies any fallback to the bundled data. |
