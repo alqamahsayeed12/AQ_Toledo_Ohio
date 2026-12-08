@@ -1,0 +1,197 @@
+[
+  {
+    "file": "july_goes_dnn_toledo.nc",
+    "source_file": "See july_sources.json",
+    "sha256": "cf723f2ac67badebf70fc27d21ac9742f62d75343989ff8a8fe9391aa842b8fe"
+  },
+  {
+    "file": "july_hrrr_toledo_72h.nc",
+    "source_file": "See july_sources.json",
+    "sha256": "05e6fa5335ca90c78ff26d87edf24be5b5c96b45fe1d6e1592a77467c49e08e7"
+  },
+  {
+    "file": "hrrr_conus_display_72h.nc",
+    "source_file": "See july_sources.json",
+    "sha256": "b3451ca86b676847085ae5fea64928f247fdb663d58641bfaf0c7fd418e3b782"
+  },
+  {
+    "file": "july_erie_pm25.csv",
+    "source_file": "See july_sources.json",
+    "sha256": "c016787e11169dc1a642284b6a150c5924c1b0dc5bf5d923f44563f7e6db52ae"
+  },
+  {
+    "file": "july_goes_aod.nc",
+    "source_file": "See july_sources.json",
+    "sha256": "a8de4b516ec428cb07ac1998b7f284c0f72d7125fc485f2dc89cfb61570995d4"
+  },
+  {
+    "file": "july17_viirs_truecolor.jpg",
+    "source_file": "See july_sources.json",
+    "sha256": "52ca31b1392dc825aa20b79a2c3f59556b531c054dc0073b0677bd4f550d16af"
+  },
+  {
+    "file": "july_lucas_county.geojson",
+    "source_file": "See july_sources.json",
+    "sha256": "ddc0f39738d788b5a0d63645f6d08c64ed50755c06812a34301810270e79c16a"
+  },
+  {
+    "file": "atlas_3d_smoke.html",
+    "source_file": "Prepared presentation map / see atlas_sources.json or workshop_basemap.json",
+    "sha256": "0d1a9818eb05b42a41d8503554f87810891a0b02a32e86582ff3ef9ac5423bb1"
+  },
+  {
+    "file": "atlas_goes.npz",
+    "source_file": "Prepared presentation map / see atlas_sources.json or workshop_basemap.json",
+    "sha256": "5342aacf9f0e50343eac131a24c6d6272ccb6cf234805f8de25a26d6b782decf"
+  },
+  {
+    "file": "atlas_july_frames.zip",
+    "source_file": "Prepared presentation map / see atlas_sources.json or workshop_basemap.json",
+    "sha256": "4283def8bb3b8ba2f247eb3bd82c0b00c117ccf27144ebd7236f7fd415e3b317"
+  },
+  {
+    "file": "atlas_oct15_imagery.zip",
+    "source_file": "Prepared presentation map / see atlas_sources.json or workshop_basemap.json",
+    "sha256": "f1c56e4a2e44cb6d4a9ce3ff90295b6ed2036417848e193d44086f47b909b28d"
+  },
+  {
+    "file": "atlas_sources.json",
+    "source_file": "Prepared presentation map / see atlas_sources.json or workshop_basemap.json",
+    "sha256": "05eda8ea58ec00d6a6d63dd38ad99d049f799a9da565f028662de5345f5a73dd"
+  },
+  {
+    "file": "atlas_tempo.npz",
+    "source_file": "Prepared presentation map / see atlas_sources.json or workshop_basemap.json",
+    "sha256": "4b0fd2cb18dd4db1dbd0efc544498a5af0dd084169112639a6772cb82522b297"
+  },
+  {
+    "file": "atlas_viirs.npz",
+    "source_file": "Prepared presentation map / see atlas_sources.json or workshop_basemap.json",
+    "sha256": "06ee39df4c95e5c3d74360142094da65a0be43a04930036484e218731a029949"
+  },
+  {
+    "file": "workshop_basemap.json",
+    "source_file": "Prepared presentation map / see atlas_sources.json or workshop_basemap.json",
+    "sha256": "6ebf3bc8ab66e73275b8b8cd6c578fd5e1868d35ed1142956c6fac6f7524ca5e"
+  },
+  {
+    "file": "toledo_airport_metar.csv",
+    "source_file": "Incident_Data_Workshop_2hr/Executed_Live_Run/workshop_outputs/raw/airport_metar.csv",
+    "sha256": "73499b3ecaf4e315ec20d1e3d1c89b9b8fb8d56957c354425d6b884c8930c31f"
+  },
+  {
+    "file": "erie_hourly_measurements.csv",
+    "source_file": "Toledo_Incident_20261020_Night/EPA_Erie_20261020_0900_EDT_24h/erie_hourly_measurements_Oct19_09EDT_to_Oct21_21EDT.csv",
+    "sha256": "30493201c59fe451d351db4121c9e88415ea9646012aa9badef8d6eea8e429aa"
+  },
+  {
+    "file": "aqm_original_grid_extraction.csv",
+    "source_file": "Toledo_Incident_20261020_Night/NOAA_AQM_PM25/NOAA_AQM_20261021_06z_Erie_grid_PM25.csv",
+    "sha256": "9f6aa7ad551d8dd0a1562010ff0d364e6c415082639607e89c585c9ef855b033"
+  },
+  {
+    "file": "goes_c07_subset.nc",
+    "source_file": "Toledo_Incident_20261020_Night/raw/OR_ABI-L2-CMIPC-M6C07_G19_s20262940131178_e20262940133563_c20262940134044.nc",
+    "sha256": "4c2165cf037b249c9ccc02460e8702bc00a300584df7ce9b69ffa223863a9ccb"
+  },
+  {
+    "file": "dnb_details.json",
+    "source_file": "Toledo_Incident_20261020_Night/cloud_screened_2km/comparison_details.json",
+    "sha256": "3fbe528ab99440119535d020ff2d6e2ffe563edb07941e7fff2d98029486edab"
+  },
+  {
+    "file": "dnb_panel_A.npz",
+    "source_file": "Toledo_Incident_20261020_Night/cloud_screened_2km/panel_A_2km.npz",
+    "sha256": "facac09675384ea5d72e49505bbbdceb2ad998094cdfa83cf365eb4cae3a4496"
+  },
+  {
+    "file": "dnb_panel_B.npz",
+    "source_file": "Toledo_Incident_20261020_Night/cloud_screened_2km/panel_B_2km.npz",
+    "sha256": "09b164739faaef937d4328bfccf573558d06f94e1cab6db68b9396a25685856e"
+  },
+  {
+    "file": "dnb_panel_C.npz",
+    "source_file": "Toledo_Incident_20261020_Night/cloud_screened_2km/panel_C_2km.npz",
+    "sha256": "38af8a3e71071fe3c1728a5dfb5870ee932e1aef8779876934110981607d2204"
+  },
+  {
+    "file": "dnb_panel_D.npz",
+    "source_file": "Toledo_Incident_20261020_Night/cloud_screened_2km/panel_D_2km.npz",
+    "sha256": "e69ab853fe7e6ca11c24a1e843d59b7fa8416cfa791af31081a302938a0a0205"
+  },
+  {
+    "file": "tempo_no2_0.png",
+    "source_file": "Toledo_Incident_20261020_Night/TEMPO_20261021_first_frames/gibs_imagery/NO2_2026-10-21T124251Z.png",
+    "sha256": "e0cf30382c61e43d30d6c6e6adbfa754b6075f4175899bef5c1650e87a41ea51"
+  },
+  {
+    "file": "tempo_no2_1.png",
+    "source_file": "Toledo_Incident_20261020_Night/TEMPO_20261021_first_frames/gibs_imagery/NO2_2026-10-21T132259Z.png",
+    "sha256": "3af6f86eb4b324a34a0923ba45afb30c9761a8dbb2b94c03609df29aa2b65d03"
+  },
+  {
+    "file": "tempo_no2_2.png",
+    "source_file": "Toledo_Incident_20261020_Night/TEMPO_20261021_first_frames/gibs_imagery/NO2_2026-10-21T142259Z.png",
+    "sha256": "75283f41c7bb6042ca637390eb67dfd3a2f4d2dca8a30e7f12313412b25f1d4e"
+  },
+  {
+    "file": "tempo_no2_3.png",
+    "source_file": "Toledo_Incident_20261020_Night/TEMPO_20261021_first_frames/gibs_imagery/NO2_2026-10-21T152259Z.png",
+    "sha256": "8b149b0471e753fe53433603f36c30e52460466d5682c3ef64d4263e20bba647"
+  },
+  {
+    "file": "tempo_hcho_0.png",
+    "source_file": "Toledo_Incident_20261020_Night/TEMPO_20261021_first_frames/gibs_imagery/HCHO_2026-10-21T124251Z.png",
+    "sha256": "e9a8bf6d9170a43afb2b3a1bb7351ad014c6e56afd3fe7e67b1c22c1b2abac7f"
+  },
+  {
+    "file": "tempo_o3_0.png",
+    "source_file": "Toledo_Incident_20261020_Night/TEMPO_20261021_first_frames/gibs_imagery/O3_2026-10-21T124251Z.png",
+    "sha256": "e54f7b46aad00ec5139bc53c5a758695e49ebee5f6432b158ffd4df55394c9ed"
+  },
+  {
+    "file": "tempo_uvai_0.png",
+    "source_file": "Toledo_Incident_20261020_Night/TEMPO_20261021_first_frames/gibs_imagery/UVAI_2026-10-21T124251Z.png",
+    "sha256": "0b07f3af7d68aa573ce8ce1a5a4b8e8958ac97ec9a4ccb3bb47ab46812563958"
+  },
+  {
+    "file": "cmr_collections_TEMPO_NO2_L3.json",
+    "source_file": "NASA CMR public metadata cache",
+    "sha256": "853f3882dfd36377b14c5b72bcf1789063f01971fcb36c90d413923495229dc6"
+  },
+  {
+    "file": "cmr_collections_TEMPO_O3TOT_L3.json",
+    "source_file": "NASA CMR public metadata cache",
+    "sha256": "70d918cb497757b44b1c9259de21e3728eb9f66726d6367f2b31886ae7a59418"
+  },
+  {
+    "file": "cmr_collections_VJ102DNB.json",
+    "source_file": "NASA CMR public metadata cache",
+    "sha256": "409d724f45214bbacc4bfc21c60f7fccf5d55e3e7394e1221f6a4a315030cd34"
+  },
+  {
+    "file": "cmr_collections_VNP02DNB.json",
+    "source_file": "NASA CMR public metadata cache",
+    "sha256": "c5e27f75232a2358d58f54f7841c446399558916d05100c94599d1aef9f600d8"
+  },
+  {
+    "file": "cmr_granules_TEMPO_NO2_L3.json",
+    "source_file": "NASA CMR public metadata cache",
+    "sha256": "4a837b57de3998e9dbad94899c92861d92d96043471ae77263e6c06f7ed81995"
+  },
+  {
+    "file": "cmr_granules_TEMPO_O3TOT_L3.json",
+    "source_file": "NASA CMR public metadata cache",
+    "sha256": "6d57d9f38d64dafc10a03bdfc8394a427d7e557a49f1b77ab36c7a0e83574acf"
+  },
+  {
+    "file": "cmr_granules_VJ102DNB.json",
+    "source_file": "NASA CMR public metadata cache",
+    "sha256": "9daa7b146747155cbcb2a4251765e1df44ee39279c8bac7ab7e046f2420fbd2e"
+  },
+  {
+    "file": "cmr_granules_VNP02DNB.json",
+    "source_file": "NASA CMR public metadata cache",
+    "sha256": "18f366256b9dda963761e2a4e3174110c473b88334aa91756fe7e1b6fe42b28b"
+  }
+]

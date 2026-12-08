@@ -1,0 +1,143 @@
+{
+  "feed": {
+    "updated": "2026-11-23T17:58:12.452Z",
+    "id": "https://cmr.earthdata.nasa.gov:443/search/collections.json?short_name=VJ102DNB&page_size=20",
+    "title": "ECHO dataset metadata",
+    "entry": [
+      {
+        "processing_level_id": "1B",
+        "cloud_hosted": true,
+        "boxes": [
+          "-90 -180 90 180"
+        ],
+        "has_combine": false,
+        "time_start": "2018-01-05T00:00:00.000Z",
+        "version_id": "2.1",
+        "dataset_id": "VIIRS/JPSS1 Day/Night Band 6-Min L1B Swath 750 m",
+        "entry_id": "VJ102DNB_2.1",
+        "has_spatial_subsetting": false,
+        "has_transforms": false,
+        "associations": {
+          "citations": [
+            "CIT4201249093-ESDIS"
+          ],
+          "visualizations": [
+            "VIS4071933441-ESDIS",
+            "VIS4071933467-ESDIS",
+            "VIS4071933491-ESDIS"
+          ]
+        },
+        "has_variables": false,
+        "data_center": "LAADS",
+        "short_name": "VJ102DNB",
+        "organizations": [
+          "NASA/GSFC/SED/ESD/HBSL/BISB/LAADS",
+          "NASA/GSFC/SED/ESD/BSL/VCST"
+        ],
+        "title": "VIIRS/JPSS1 Day/Night Band 6-Min L1B Swath 750 m",
+        "coordinate_system": "CARTESIAN",
+        "summary": "The VIIRS/JPSS1 Day/Night Band 6-Min L1B Swath 750 m, short-name VJ102DNB is platform-derived single NASA VIIRS panchromatic Day-Night band (DNB) calibrated radiance product.  The DNB is one of the M-bands with an at-nadir spatial resolution of 750 meters (across the entire scan).  The panchromatic DNB\u2019s spectral wavelength ranges from 0.5 \u00b5m to 0.9 \u00b5m.  It facilitates measuring night lights, reflected solar/lunar lights with a large dynamic range between a low of a quarter moon illumination to the brightest daylight.\r\n\r\nThe spatial resolution of the instrument at viewing nadir is approximately 750 m for the DNB and the Moderate-resolution Bands and 375m for the Imagery bands. The DNB is aggregated to maintain nearly constant horizontal spatial resolution across the swath.",
+        "service_features": {
+          "opendap": {
+            "has_formats": false,
+            "has_variables": false,
+            "has_transforms": false,
+            "has_combine": false,
+            "has_spatial_subsetting": false,
+            "has_temporal_subsetting": false
+          },
+          "esi": {
+            "has_formats": false,
+            "has_variables": false,
+            "has_transforms": false,
+            "has_combine": false,
+            "has_spatial_subsetting": false,
+            "has_temporal_subsetting": false
+          },
+          "harmony": {
+            "has_formats": false,
+            "has_variables": false,
+            "has_transforms": false,
+            "has_combine": false,
+            "has_spatial_subsetting": false,
+            "has_temporal_subsetting": false
+          }
+        },
+        "orbit_parameters": {},
+        "id": "C2105083756-LAADS",
+        "has_formats": false,
+        "consortiums": [
+          "GEOSS",
+          "EOSDIS"
+        ],
+        "original_format": "UMM_JSON",
+        "collection_data_type": "SCIENCE_QUALITY",
+        "archive_center": "NASA/GSFC/SED/ESD/HBSL/BISB/LAADS",
+        "has_temporal_subsetting": false,
+        "browse_flag": false,
+        "platforms": [
+          "NOAA-20"
+        ],
+        "association_details": {
+          "citations": [
+            {
+              "concept_id": "CIT4201249093-ESDIS"
+            }
+          ],
+          "visualizations": [
+            {
+              "concept_id": "VIS4071933441-ESDIS"
+            },
+            {
+              "concept_id": "VIS4071933467-ESDIS"
+            },
+            {
+              "concept_id": "VIS4071933491-ESDIS"
+            }
+          ]
+        },
+        "online_access_flag": true,
+        "links": [
+          {
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/metadata#",
+            "hreflang": "en-US",
+            "href": "https://doi.org/10.5067/VIIRS/VJ102DNB.021"
+          },
+          {
+            "length": "0KB",
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/data#",
+            "hreflang": "en-US",
+            "href": "https://ladsweb.modaps.eosdis.nasa.gov/search/order/2/VJ102DNB--5201"
+          },
+          {
+            "length": "0KB",
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/data#",
+            "hreflang": "en-US",
+            "href": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5201/VJ102DNB/"
+          },
+          {
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/service#",
+            "type": "text/html",
+            "hreflang": "en-US",
+            "href": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/5201/VJ102DNB/contents.html"
+          },
+          {
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/documentation#",
+            "hreflang": "en-US",
+            "href": "https://ladsweb.modaps.eosdis.nasa.gov/missions-and-measurements/viirs/NASA_VIIRS_L1B_UG_August_2021.pdf"
+          },
+          {
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/documentation#",
+            "hreflang": "en-US",
+            "href": "https://ladsweb.modaps.eosdis.nasa.gov/missions-and-measurements/viirs/NASARevisedJPSSVIIRSRadCalATBD2014.pdf"
+          },
+          {
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/data#",
+            "hreflang": "en-US",
+            "href": "https://search.earthdata.nasa.gov/search/granules?p=C2105083756-LAADS"
+          }
+        ]
+      }
+    ]
+  }
+}

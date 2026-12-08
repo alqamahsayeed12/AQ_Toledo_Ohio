@@ -1,0 +1,158 @@
+{
+  "times": [
+    "2026-10-21T12:42:51Z",
+    "2026-10-21T13:22:59Z",
+    "2026-10-21T14:22:59Z",
+    "2026-10-21T15:22:59Z"
+  ],
+  "bbox": [
+    -85.2,
+    40.4,
+    -81.8,
+    43.0
+  ],
+  "source": "NASA GIBS rendered images",
+  "limitations": "Scientific NetCDF access returned Earthdata 401. No numerical arrays inferred from RGB. GIBS standard rendering and masks retained; no additional independent cloud screening. Column gases are not surface concentration; UVAI is not PM or AOD. No incident attribution.",
+  "requests": [
+    {
+      "product": "NO2",
+      "time": "2026-10-21T12:02:43Z",
+      "request": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=TEMPO_L3_NO2_Vertical_Column_Troposphere&STYLES=&SRS=EPSG%3A4326&BBOX=-85.2%2C40.4%2C-81.8%2C43.0&WIDTH=680&HEIGHT=520&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-10-21T12%3A02%3A43Z"
+    },
+    {
+      "product": "HCHO",
+      "time": "2026-10-21T12:02:43Z",
+      "request": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=TEMPO_L3_Formaldehyde_Vertical_Column&STYLES=&SRS=EPSG%3A4326&BBOX=-85.2%2C40.4%2C-81.8%2C43.0&WIDTH=680&HEIGHT=520&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-10-21T12%3A02%3A43Z"
+    },
+    {
+      "product": "O3",
+      "time": "2026-10-21T12:02:43Z",
+      "request": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=TEMPO_L3_Ozone_Column_Amount&STYLES=&SRS=EPSG%3A4326&BBOX=-85.2%2C40.4%2C-81.8%2C43.0&WIDTH=680&HEIGHT=520&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-10-21T12%3A02%3A43Z"
+    },
+    {
+      "product": "UVAI",
+      "time": "2026-10-21T12:02:43Z",
+      "request": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=TEMPO_L3_Ozone_UV_Aerosol_Index&STYLES=&SRS=EPSG%3A4326&BBOX=-85.2%2C40.4%2C-81.8%2C43.0&WIDTH=680&HEIGHT=520&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-10-21T12%3A02%3A43Z"
+    },
+    {
+      "product": "NO2",
+      "time": "2026-10-21T12:42:51Z",
+      "request": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=TEMPO_L3_NO2_Vertical_Column_Troposphere&STYLES=&SRS=EPSG%3A4326&BBOX=-85.2%2C40.4%2C-81.8%2C43.0&WIDTH=680&HEIGHT=520&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-10-21T12%3A42%3A51Z"
+    },
+    {
+      "product": "HCHO",
+      "time": "2026-10-21T12:42:51Z",
+      "request": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=TEMPO_L3_Formaldehyde_Vertical_Column&STYLES=&SRS=EPSG%3A4326&BBOX=-85.2%2C40.4%2C-81.8%2C43.0&WIDTH=680&HEIGHT=520&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-10-21T12%3A42%3A51Z"
+    },
+    {
+      "product": "O3",
+      "time": "2026-10-21T12:42:51Z",
+      "request": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=TEMPO_L3_Ozone_Column_Amount&STYLES=&SRS=EPSG%3A4326&BBOX=-85.2%2C40.4%2C-81.8%2C43.0&WIDTH=680&HEIGHT=520&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-10-21T12%3A42%3A51Z"
+    },
+    {
+      "product": "UVAI",
+      "time": "2026-10-21T12:42:51Z",
+      "request": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=TEMPO_L3_Ozone_UV_Aerosol_Index&STYLES=&SRS=EPSG%3A4326&BBOX=-85.2%2C40.4%2C-81.8%2C43.0&WIDTH=680&HEIGHT=520&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-10-21T12%3A42%3A51Z"
+    },
+    {
+      "product": "NO2",
+      "time": "2026-10-21T13:22:59Z",
+      "request": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=TEMPO_L3_NO2_Vertical_Column_Troposphere&STYLES=&SRS=EPSG%3A4326&BBOX=-85.2%2C40.4%2C-81.8%2C43.0&WIDTH=680&HEIGHT=520&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-10-21T13%3A22%3A59Z"
+    },
+    {
+      "product": "HCHO",
+      "time": "2026-10-21T13:22:59Z",
+      "request": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=TEMPO_L3_Formaldehyde_Vertical_Column&STYLES=&SRS=EPSG%3A4326&BBOX=-85.2%2C40.4%2C-81.8%2C43.0&WIDTH=680&HEIGHT=520&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-10-21T13%3A22%3A59Z"
+    },
+    {
+      "product": "O3",
+      "time": "2026-10-21T13:22:59Z",
+      "request": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=TEMPO_L3_Ozone_Column_Amount&STYLES=&SRS=EPSG%3A4326&BBOX=-85.2%2C40.4%2C-81.8%2C43.0&WIDTH=680&HEIGHT=520&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-10-21T13%3A22%3A59Z"
+    },
+    {
+      "product": "UVAI",
+      "time": "2026-10-21T13:22:59Z",
+      "request": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=TEMPO_L3_Ozone_UV_Aerosol_Index&STYLES=&SRS=EPSG%3A4326&BBOX=-85.2%2C40.4%2C-81.8%2C43.0&WIDTH=680&HEIGHT=520&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-10-21T13%3A22%3A59Z"
+    },
+    {
+      "product": "NO2",
+      "time": "2026-10-21T14:22:59Z",
+      "request": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=TEMPO_L3_NO2_Vertical_Column_Troposphere&STYLES=&SRS=EPSG%3A4326&BBOX=-85.2%2C40.4%2C-81.8%2C43.0&WIDTH=680&HEIGHT=520&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-10-21T14%3A22%3A59Z"
+    },
+    {
+      "product": "HCHO",
+      "time": "2026-10-21T14:22:59Z",
+      "request": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=TEMPO_L3_Formaldehyde_Vertical_Column&STYLES=&SRS=EPSG%3A4326&BBOX=-85.2%2C40.4%2C-81.8%2C43.0&WIDTH=680&HEIGHT=520&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-10-21T14%3A22%3A59Z"
+    },
+    {
+      "product": "O3",
+      "time": "2026-10-21T14:22:59Z",
+      "request": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=TEMPO_L3_Ozone_Column_Amount&STYLES=&SRS=EPSG%3A4326&BBOX=-85.2%2C40.4%2C-81.8%2C43.0&WIDTH=680&HEIGHT=520&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-10-21T14%3A22%3A59Z"
+    },
+    {
+      "product": "UVAI",
+      "time": "2026-10-21T14:22:59Z",
+      "request": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=TEMPO_L3_Ozone_UV_Aerosol_Index&STYLES=&SRS=EPSG%3A4326&BBOX=-85.2%2C40.4%2C-81.8%2C43.0&WIDTH=680&HEIGHT=520&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-10-21T14%3A22%3A59Z"
+    },
+    {
+      "product": "NO2",
+      "time": "2026-10-21T15:22:59Z",
+      "request": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=TEMPO_L3_NO2_Vertical_Column_Troposphere&STYLES=&SRS=EPSG%3A4326&BBOX=-85.2%2C40.4%2C-81.8%2C43.0&WIDTH=680&HEIGHT=520&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-10-21T15%3A22%3A59Z"
+    },
+    {
+      "product": "HCHO",
+      "time": "2026-10-21T15:22:59Z",
+      "request": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=TEMPO_L3_Formaldehyde_Vertical_Column&STYLES=&SRS=EPSG%3A4326&BBOX=-85.2%2C40.4%2C-81.8%2C43.0&WIDTH=680&HEIGHT=520&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-10-21T15%3A22%3A59Z"
+    },
+    {
+      "product": "O3",
+      "time": "2026-10-21T15:22:59Z",
+      "request": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=TEMPO_L3_Ozone_Column_Amount&STYLES=&SRS=EPSG%3A4326&BBOX=-85.2%2C40.4%2C-81.8%2C43.0&WIDTH=680&HEIGHT=520&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-10-21T15%3A22%3A59Z"
+    },
+    {
+      "product": "UVAI",
+      "time": "2026-10-21T15:22:59Z",
+      "request": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=TEMPO_L3_Ozone_UV_Aerosol_Index&STYLES=&SRS=EPSG%3A4326&BBOX=-85.2%2C40.4%2C-81.8%2C43.0&WIDTH=680&HEIGHT=520&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-10-21T15%3A22%3A59Z"
+    },
+    {
+      "product": "NO2",
+      "time": "2026-10-21T17:22:59Z",
+      "request": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=TEMPO_L3_NO2_Vertical_Column_Troposphere&STYLES=&SRS=EPSG%3A4326&BBOX=-85.2%2C40.4%2C-81.8%2C43.0&WIDTH=680&HEIGHT=520&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-10-21T17%3A22%3A59Z"
+    },
+    {
+      "product": "HCHO",
+      "time": "2026-10-21T17:22:59Z",
+      "request": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=TEMPO_L3_Formaldehyde_Vertical_Column&STYLES=&SRS=EPSG%3A4326&BBOX=-85.2%2C40.4%2C-81.8%2C43.0&WIDTH=680&HEIGHT=520&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-10-21T17%3A22%3A59Z"
+    },
+    {
+      "product": "O3",
+      "time": "2026-10-21T17:22:59Z",
+      "request": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=TEMPO_L3_Ozone_Column_Amount&STYLES=&SRS=EPSG%3A4326&BBOX=-85.2%2C40.4%2C-81.8%2C43.0&WIDTH=680&HEIGHT=520&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-10-21T17%3A22%3A59Z"
+    },
+    {
+      "product": "UVAI",
+      "time": "2026-10-21T17:22:59Z",
+      "request": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=TEMPO_L3_Ozone_UV_Aerosol_Index&STYLES=&SRS=EPSG%3A4326&BBOX=-85.2%2C40.4%2C-81.8%2C43.0&WIDTH=680&HEIGHT=520&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-10-21T17%3A22%3A59Z"
+    },
+    {
+      "product": "NO2",
+      "time": "2026-10-21T18:22:59Z",
+      "request": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=TEMPO_L3_NO2_Vertical_Column_Troposphere&STYLES=&SRS=EPSG%3A4326&BBOX=-85.2%2C40.4%2C-81.8%2C43.0&WIDTH=680&HEIGHT=520&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-10-21T18%3A22%3A59Z"
+    },
+    {
+      "product": "HCHO",
+      "time": "2026-10-21T18:22:59Z",
+      "request": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=TEMPO_L3_Formaldehyde_Vertical_Column&STYLES=&SRS=EPSG%3A4326&BBOX=-85.2%2C40.4%2C-81.8%2C43.0&WIDTH=680&HEIGHT=520&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-10-21T18%3A22%3A59Z"
+    },
+    {
+      "product": "O3",
+      "time": "2026-10-21T18:22:59Z",
+      "request": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=TEMPO_L3_Ozone_Column_Amount&STYLES=&SRS=EPSG%3A4326&BBOX=-85.2%2C40.4%2C-81.8%2C43.0&WIDTH=680&HEIGHT=520&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-10-21T18%3A22%3A59Z"
+    },
+    {
+      "product": "UVAI",
+      "time": "2026-10-21T18:22:59Z",
+      "request": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=TEMPO_L3_Ozone_UV_Aerosol_Index&STYLES=&SRS=EPSG%3A4326&BBOX=-85.2%2C40.4%2C-81.8%2C43.0&WIDTH=680&HEIGHT=520&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-10-21T18%3A22%3A59Z"
+    }
+  ]
+}

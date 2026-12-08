@@ -1,0 +1,478 @@
+{
+  "feed": {
+    "updated": "2026-11-23T17:58:11.209Z",
+    "id": "https://cmr.earthdata.nasa.gov:443/search/collections.json?short_name=TEMPO_O3TOT_L3&page_size=20",
+    "title": "ECHO dataset metadata",
+    "entry": [
+      {
+        "processing_level_id": "3",
+        "cloud_hosted": true,
+        "has_combine": false,
+        "time_start": "2023-08-02T00:00:00.000Z",
+        "version_id": "V04",
+        "dataset_id": "TEMPO gridded ozone total column V04 (PROVISIONAL)\u00a0",
+        "entry_id": "TEMPO_O3TOT_L3_V04",
+        "has_spatial_subsetting": true,
+        "has_transforms": true,
+        "associations": {
+          "variables": [
+            "V3730346491-LARC_CLOUD",
+            "V3730346887-LARC_CLOUD",
+            "V3730346618-LARC_CLOUD",
+            "V3730346572-LARC_CLOUD",
+            "V3730346638-LARC_CLOUD",
+            "V3730346344-LARC_CLOUD",
+            "V3730346198-LARC_CLOUD",
+            "V3730346510-LARC_CLOUD",
+            "V3730346366-LARC_CLOUD",
+            "V3730346667-LARC_CLOUD",
+            "V3730346698-LARC_CLOUD",
+            "V3730346761-LARC_CLOUD",
+            "V3730346555-LARC_CLOUD",
+            "V3730346590-LARC_CLOUD",
+            "V3730346498-LARC_CLOUD",
+            "V3730346842-LARC_CLOUD",
+            "V3730346799-LARC_CLOUD",
+            "V3730346862-LARC_CLOUD",
+            "V3730346531-LARC_CLOUD"
+          ],
+          "services": [
+            "S2164732315-XYZ_PROV",
+            "S3616918458-LARC_CLOUD",
+            "S2874702816-XYZ_PROV"
+          ],
+          "visualizations": [
+            "VIS4086808420-ESDIS",
+            "VIS4086808630-ESDIS",
+            "VIS4086808342-ESDIS"
+          ],
+          "data-quality-summaries": [
+            "DQS3707684858-LARC_CLOUD"
+          ]
+        },
+        "has_variables": true,
+        "data_center": "LARC_CLOUD",
+        "short_name": "TEMPO_O3TOT_L3",
+        "organizations": [
+          "NASA/LARC/SD/ASDC"
+        ],
+        "title": "TEMPO gridded ozone total column V04 (PROVISIONAL)\u00a0",
+        "coordinate_system": "CARTESIAN",
+        "summary": "Total ozone Level 3 (PROVISIONAL)\u00a0files provide ozone information on a regular grid covering the TEMPO field of regard for nominal TEMPO observations. Level 3 files are derived by combining information from all Level 2 files constituting a TEMPO East-West scan cycle. The files are provided in netCDF4 format, and contain information on total column ozone and some auxiliary derived and ancillary input parameters including effective cloud fraction, effective cloud pressure, radiative cloud fraction, SO2 index, and terrain pressure. The re-gridding algorithm uses an area-weighted approach. These data reached provisional validation on December 9, 2024.",
+        "service_features": {
+          "harmony": {
+            "has_formats": true,
+            "has_variables": true,
+            "has_transforms": false,
+            "has_combine": false,
+            "has_spatial_subsetting": true,
+            "has_temporal_subsetting": true
+          },
+          "opendap": {
+            "has_formats": false,
+            "has_variables": false,
+            "has_transforms": false,
+            "has_combine": false,
+            "has_spatial_subsetting": false,
+            "has_temporal_subsetting": false
+          },
+          "esi": {
+            "has_formats": false,
+            "has_variables": false,
+            "has_transforms": false,
+            "has_combine": false,
+            "has_spatial_subsetting": false,
+            "has_temporal_subsetting": false
+          }
+        },
+        "orbit_parameters": {},
+        "id": "C3685896625-LARC_CLOUD",
+        "has_formats": true,
+        "consortiums": [
+          "GEOSS",
+          "EOSDIS"
+        ],
+        "original_format": "UMM_JSON",
+        "archive_center": "NASA/LARC/SD/ASDC",
+        "has_temporal_subsetting": true,
+        "browse_flag": true,
+        "polygons": [
+          [
+            "10 -170 10 -10 80 -10 80 -170 10 -170"
+          ]
+        ],
+        "platforms": [
+          "IS-40e"
+        ],
+        "association_details": {
+          "variables": [
+            {
+              "concept_id": "V3730346491-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3730346887-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3730346618-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3730346572-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3730346638-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3730346344-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3730346198-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3730346510-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3730346366-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3730346667-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3730346698-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3730346761-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3730346555-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3730346590-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3730346498-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3730346842-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3730346799-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3730346862-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3730346531-LARC_CLOUD"
+            }
+          ],
+          "services": [
+            {
+              "concept_id": "S2164732315-XYZ_PROV"
+            },
+            {
+              "concept_id": "S3616918458-LARC_CLOUD"
+            },
+            {
+              "concept_id": "S2874702816-XYZ_PROV"
+            }
+          ],
+          "visualizations": [
+            {
+              "concept_id": "VIS4086808420-ESDIS"
+            },
+            {
+              "concept_id": "VIS4086808630-ESDIS"
+            },
+            {
+              "concept_id": "VIS4086808342-ESDIS"
+            }
+          ],
+          "data-quality-summaries": [
+            {
+              "concept_id": "DQS3707684858-LARC_CLOUD"
+            }
+          ]
+        },
+        "online_access_flag": true,
+        "links": [
+          {
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/metadata#",
+            "hreflang": "en-US",
+            "href": "https://tempo.si.edu"
+          },
+          {
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/metadata#",
+            "hreflang": "en-US",
+            "href": "https://doi.org/10.5067/IS-40e/TEMPO/O3TOT_L3.004"
+          },
+          {
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/browse#",
+            "hreflang": "en-US",
+            "href": "https://asdc.larc.nasa.gov/static/images/project_logos/tempo.png"
+          },
+          {
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/documentation#",
+            "hreflang": "en-US",
+            "href": "https://asdc.larc.nasa.gov/citing-data"
+          },
+          {
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/data#",
+            "hreflang": "en-US",
+            "href": "https://search.earthdata.nasa.gov/search/granules?p=C3685896625-LARC_CLOUD"
+          },
+          {
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/documentation#",
+            "hreflang": "en-US",
+            "href": "https://asdc.larc.nasa.gov/documents/tempo/V2.2_TEMPO_O3TOT_Algorithm_description.pdf"
+          },
+          {
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/documentation#",
+            "hreflang": "en-US",
+            "href": "https://asdc.larc.nasa.gov/documents/tempo/guide/V2.3_User_guide_O3TOT.pdf"
+          },
+          {
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/metadata#",
+            "hreflang": "en-US",
+            "href": "https://www.earthdata.nasa.gov/data/instruments/tempo"
+          },
+          {
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/data#",
+            "hreflang": "en-US",
+            "href": "https://cmr.earthdata.nasa.gov/virtual-directory/collections/C3685896625-LARC_CLOUD"
+          }
+        ]
+      },
+      {
+        "processing_level_id": "3",
+        "cloud_hosted": true,
+        "has_combine": false,
+        "time_start": "2023-08-02T00:00:00.000Z",
+        "version_id": "V03",
+        "dataset_id": "TEMPO gridded ozone total column V03 (PROVISIONAL)",
+        "entry_id": "TEMPO_O3TOT_L3_V03",
+        "has_spatial_subsetting": true,
+        "has_transforms": true,
+        "associations": {
+          "variables": [
+            "V3004812969-LARC_CLOUD",
+            "V3004813047-LARC_CLOUD",
+            "V3004813009-LARC_CLOUD",
+            "V3004812976-LARC_CLOUD",
+            "V3004813017-LARC_CLOUD",
+            "V3004813000-LARC_CLOUD",
+            "V3004812962-LARC_CLOUD",
+            "V3004812942-LARC_CLOUD",
+            "V3004813034-LARC_CLOUD",
+            "V3004812955-LARC_CLOUD",
+            "V3004812986-LARC_CLOUD",
+            "V3004812948-LARC_CLOUD",
+            "V3004813038-LARC_CLOUD",
+            "V3004813030-LARC_CLOUD",
+            "V3004813026-LARC_CLOUD",
+            "V3004812991-LARC_CLOUD",
+            "V3004812938-LARC_CLOUD",
+            "V3004813013-LARC_CLOUD",
+            "V3004812996-LARC_CLOUD"
+          ],
+          "services": [
+            "S2874702816-XYZ_PROV",
+            "S2164732315-XYZ_PROV",
+            "S3616918458-LARC_CLOUD"
+          ],
+          "data-quality-summaries": [
+            "DQS3322503851-LARC_CLOUD"
+          ]
+        },
+        "has_variables": true,
+        "data_center": "LARC_CLOUD",
+        "short_name": "TEMPO_O3TOT_L3",
+        "organizations": [
+          "NASA/LARC/SD/ASDC"
+        ],
+        "title": "TEMPO gridded ozone total column V03 (PROVISIONAL)",
+        "coordinate_system": "CARTESIAN",
+        "summary": "These data remain available for comparison/validation purposes of the V04 data. The TEMPO V04 data should be used for analysis and applications. Total ozone Level 3 files provide ozone information on a regular grid covering the TEMPO field of regard for nominal TEMPO observations. Level 3 files are derived by combining information from all Level 2 files constituting a TEMPO East-West scan cycle. The files are provided in netCDF4 format, and contain information on total column ozone and some auxiliary derived and ancillary input parameters including effective cloud fraction, effective cloud pressure, radiative cloud fraction, SO2 index, and terrain pressure. The re-gridding algorithm uses an area-weighted approach. These data reached provisional validation on December 9, 2024.",
+        "time_end": "2025-09-16T23:59:00.000Z",
+        "service_features": {
+          "harmony": {
+            "has_formats": true,
+            "has_variables": true,
+            "has_transforms": false,
+            "has_combine": false,
+            "has_spatial_subsetting": true,
+            "has_temporal_subsetting": true
+          },
+          "opendap": {
+            "has_formats": false,
+            "has_variables": false,
+            "has_transforms": false,
+            "has_combine": false,
+            "has_spatial_subsetting": false,
+            "has_temporal_subsetting": false
+          },
+          "esi": {
+            "has_formats": false,
+            "has_variables": false,
+            "has_transforms": false,
+            "has_combine": false,
+            "has_spatial_subsetting": false,
+            "has_temporal_subsetting": false
+          }
+        },
+        "orbit_parameters": {},
+        "id": "C2930764281-LARC_CLOUD",
+        "has_formats": true,
+        "consortiums": [
+          "GEOSS",
+          "EOSDIS"
+        ],
+        "original_format": "UMM_JSON",
+        "archive_center": "NASA/LARC/SD/ASDC",
+        "has_temporal_subsetting": true,
+        "browse_flag": true,
+        "polygons": [
+          [
+            "10 -170 10 -10 80 -10 80 -170 10 -170"
+          ]
+        ],
+        "platforms": [
+          "IS-40e"
+        ],
+        "association_details": {
+          "variables": [
+            {
+              "concept_id": "V3004812969-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3004813047-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3004813009-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3004812976-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3004813017-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3004813000-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3004812962-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3004812942-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3004813034-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3004812955-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3004812986-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3004812948-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3004813038-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3004813030-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3004813026-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3004812991-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3004812938-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3004813013-LARC_CLOUD"
+            },
+            {
+              "concept_id": "V3004812996-LARC_CLOUD"
+            }
+          ],
+          "services": [
+            {
+              "concept_id": "S2874702816-XYZ_PROV"
+            },
+            {
+              "concept_id": "S2164732315-XYZ_PROV"
+            },
+            {
+              "concept_id": "S3616918458-LARC_CLOUD"
+            }
+          ],
+          "data-quality-summaries": [
+            {
+              "concept_id": "DQS3322503851-LARC_CLOUD"
+            }
+          ]
+        },
+        "online_access_flag": true,
+        "links": [
+          {
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/metadata#",
+            "hreflang": "en-US",
+            "href": "http://tempo.si.edu"
+          },
+          {
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/metadata#",
+            "hreflang": "en-US",
+            "href": "https://doi.org/10.5067/IS-40e/TEMPO/O3TOT_L3.003"
+          },
+          {
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/browse#",
+            "hreflang": "en-US",
+            "href": "https://asdc.larc.nasa.gov/static/images/project_logos/tempo.png"
+          },
+          {
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/documentation#",
+            "hreflang": "en-US",
+            "href": "https://asdc.larc.nasa.gov/citing-data"
+          },
+          {
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/documentation#",
+            "hreflang": "en-US",
+            "href": "https://asdc.larc.nasa.gov/project/TEMPO"
+          },
+          {
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/data#",
+            "hreflang": "en-US",
+            "href": "https://search.earthdata.nasa.gov/search/granules?p=C2930764281-LARC_CLOUD"
+          },
+          {
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/documentation#",
+            "hreflang": "en-US",
+            "href": "https://asdc.larc.nasa.gov/documents/tempo/TEMPO_O3TOT_Algorithm_description_V1.1.pdf"
+          },
+          {
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/documentation#",
+            "hreflang": "en-US",
+            "href": "https://asdc.larc.nasa.gov/documents/tempo/guide/TEMPO_User_guide_O3TOT_V1.1.pdf"
+          },
+          {
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/documentation#",
+            "hreflang": "en-US",
+            "href": "https://asdc.larc.nasa.gov/documents/tempo/TEMPO_L2_Trace_Gas_Validation_Assessment_V1.0.pdf"
+          },
+          {
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/metadata#",
+            "hreflang": "en-US",
+            "href": "https://www.earthdata.nasa.gov/data/instruments/tempo"
+          },
+          {
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/data#",
+            "hreflang": "en-US",
+            "href": "https://cmr.earthdata.nasa.gov/virtual-directory/collections/C2930764281-LARC_CLOUD"
+          }
+        ]
+      }
+    ]
+  }
+}

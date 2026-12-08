@@ -1,0 +1,199 @@
+{
+  "feed": {
+    "updated": "2026-11-23T17:58:14.113Z",
+    "id": "https://cmr.earthdata.nasa.gov:443/search/granules.json?collection_concept_id=C2105083756-LAADS&bounding_box=-83.9%2C41.4%2C-83.15%2C42.0&temporal=2026-10-21T00%3A00%3A00Z%2C2026-10-21T12%3A00%3A00Z&page_size=100&sort_key=start_date",
+    "title": "ECHO granule metadata",
+    "entry": [
+      {
+        "producer_granule_id": "VJ102DNB.A2026294.0624.021.2026294134926.nc",
+        "time_start": "2026-10-21T06:24:00.000Z",
+        "updated": "2026-10-21T14:00:03.630Z",
+        "dataset_id": "VIIRS/JPSS1 Day/Night Band 6-Min L1B Swath 750 m",
+        "data_center": "LAADS",
+        "title": "LAADS:10084356624",
+        "coordinate_system": "GEODETIC",
+        "day_night_flag": "NIGHT",
+        "time_end": "2026-10-21T06:30:00.000Z",
+        "id": "G4381515801-LAADS",
+        "original_format": "ECHO10",
+        "granule_size": "39.7295417785645",
+        "browse_flag": false,
+        "polygons": [
+          [
+            "42.926102 -36.527245 51.993969 -84.483765 31.352121 -85.476082 24.826937 -48.867619 42.926102 -36.527245"
+          ]
+        ],
+        "collection_concept_id": "C2105083756-LAADS",
+        "online_access_flag": true,
+        "links": [
+          {
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/data#",
+            "type": "application/x-netcdf",
+            "hreflang": "en-US",
+            "href": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VJ102DNB/VJ102DNB.A2026294.0624.021.2026294134926.nc"
+          },
+          {
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/s3#",
+            "type": "application/x-netcdf",
+            "hreflang": "en-US",
+            "href": "s3://prod-lads/VJ102DNB/VJ102DNB.A2026294.0624.021.2026294134926.nc"
+          },
+          {
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/service#",
+            "type": "text/html",
+            "title": "This file may be accessed using OPeNDAP directly from this link (OPENDAP DATA)",
+            "hreflang": "en-US",
+            "href": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/5201/VJ102DNB/2026/294/VJ102DNB.A2026294.0624.021.2026294134926.nc.html"
+          },
+          {
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/documentation#",
+            "type": "text/html",
+            "title": "A link to Data set landing page (Data Set Landing Page)",
+            "hreflang": "en-US",
+            "href": "http://doi.org/10.5067/VIIRS/VJ102DNB.021"
+          },
+          {
+            "inherited": true,
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/metadata#",
+            "hreflang": "en-US",
+            "href": "https://doi.org/10.5067/VIIRS/VJ102DNB.021"
+          },
+          {
+            "inherited": true,
+            "length": "0KB",
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/data#",
+            "hreflang": "en-US",
+            "href": "https://ladsweb.modaps.eosdis.nasa.gov/search/order/2/VJ102DNB--5201"
+          },
+          {
+            "inherited": true,
+            "length": "0KB",
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/data#",
+            "hreflang": "en-US",
+            "href": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5201/VJ102DNB/"
+          },
+          {
+            "inherited": true,
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/service#",
+            "type": "text/html",
+            "hreflang": "en-US",
+            "href": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/5201/VJ102DNB/contents.html"
+          },
+          {
+            "inherited": true,
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/documentation#",
+            "hreflang": "en-US",
+            "href": "https://ladsweb.modaps.eosdis.nasa.gov/missions-and-measurements/viirs/NASA_VIIRS_L1B_UG_August_2021.pdf"
+          },
+          {
+            "inherited": true,
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/documentation#",
+            "hreflang": "en-US",
+            "href": "https://ladsweb.modaps.eosdis.nasa.gov/missions-and-measurements/viirs/NASARevisedJPSSVIIRSRadCalATBD2014.pdf"
+          },
+          {
+            "inherited": true,
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/data#",
+            "hreflang": "en-US",
+            "href": "https://search.earthdata.nasa.gov/search/granules?p=C2105083756-LAADS"
+          }
+        ]
+      },
+      {
+        "producer_granule_id": "VJ102DNB.A2026294.0806.021.2026294155909.nc",
+        "time_start": "2026-10-21T08:06:00.000Z",
+        "updated": "2026-10-21T16:04:13.230Z",
+        "dataset_id": "VIIRS/JPSS1 Day/Night Band 6-Min L1B Swath 750 m",
+        "data_center": "LAADS",
+        "title": "LAADS:10084604060",
+        "coordinate_system": "GEODETIC",
+        "day_night_flag": "NIGHT",
+        "time_end": "2026-10-21T08:12:00.000Z",
+        "id": "G4381635958-LAADS",
+        "original_format": "ECHO10",
+        "granule_size": "39.7066335678101",
+        "browse_flag": false,
+        "polygons": [
+          [
+            "41.555214 -63.193047 50.332932 -109.790817 29.578691 -111.042442 23.197273 -75.001129 41.555214 -63.193047"
+          ]
+        ],
+        "collection_concept_id": "C2105083756-LAADS",
+        "online_access_flag": true,
+        "links": [
+          {
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/data#",
+            "type": "application/x-netcdf",
+            "hreflang": "en-US",
+            "href": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VJ102DNB/VJ102DNB.A2026294.0806.021.2026294155909.nc"
+          },
+          {
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/s3#",
+            "type": "application/x-netcdf",
+            "hreflang": "en-US",
+            "href": "s3://prod-lads/VJ102DNB/VJ102DNB.A2026294.0806.021.2026294155909.nc"
+          },
+          {
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/service#",
+            "type": "text/html",
+            "title": "This file may be accessed using OPeNDAP directly from this link (OPENDAP DATA)",
+            "hreflang": "en-US",
+            "href": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/5201/VJ102DNB/2026/294/VJ102DNB.A2026294.0806.021.2026294155909.nc.html"
+          },
+          {
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/documentation#",
+            "type": "text/html",
+            "title": "A link to Data set landing page (Data Set Landing Page)",
+            "hreflang": "en-US",
+            "href": "http://doi.org/10.5067/VIIRS/VJ102DNB.021"
+          },
+          {
+            "inherited": true,
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/metadata#",
+            "hreflang": "en-US",
+            "href": "https://doi.org/10.5067/VIIRS/VJ102DNB.021"
+          },
+          {
+            "inherited": true,
+            "length": "0KB",
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/data#",
+            "hreflang": "en-US",
+            "href": "https://ladsweb.modaps.eosdis.nasa.gov/search/order/2/VJ102DNB--5201"
+          },
+          {
+            "inherited": true,
+            "length": "0KB",
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/data#",
+            "hreflang": "en-US",
+            "href": "https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5201/VJ102DNB/"
+          },
+          {
+            "inherited": true,
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/service#",
+            "type": "text/html",
+            "hreflang": "en-US",
+            "href": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/5201/VJ102DNB/contents.html"
+          },
+          {
+            "inherited": true,
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/documentation#",
+            "hreflang": "en-US",
+            "href": "https://ladsweb.modaps.eosdis.nasa.gov/missions-and-measurements/viirs/NASA_VIIRS_L1B_UG_August_2021.pdf"
+          },
+          {
+            "inherited": true,
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/documentation#",
+            "hreflang": "en-US",
+            "href": "https://ladsweb.modaps.eosdis.nasa.gov/missions-and-measurements/viirs/NASARevisedJPSSVIIRSRadCalATBD2014.pdf"
+          },
+          {
+            "inherited": true,
+            "rel": "http://esipfed.org/ns/fedsearch/1.1/data#",
+            "hreflang": "en-US",
+            "href": "https://search.earthdata.nasa.gov/search/granules?p=C2105083756-LAADS"
+          }
+        ]
+      }
+    ]
+  }
+}
