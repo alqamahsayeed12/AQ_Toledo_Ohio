@@ -1,0 +1,75 @@
+name: Run workshop notebook
+
+on:
+  workflow_dispatch:
+    inputs:
+      data_mode:
+        description: July data sources (October uses the classroom case files)
+        type: choice
+        required: true
+        default: auto
+        options:
+          - auto
+          - offline
+
+permissions:
+  contents: read
+
+jobs:
+  workshop:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      WORKSHOP_JULY_MODE: ${{ inputs.data_mode }}
+    steps:
+      - name: Check out the workshop
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Set up Python 3.11
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.11'
+      - name: Install the classroom environment
+        run: python -m pip install --disable-pip-version-check -r requirements.txt "nbconvert>=7,<8"
+      - name: Check bundled data and observation intervals
+        run: python tools/check_workshop_intervals.py
+      - name: Execute the notebook and export HTML
+        run: |
+          python -m jupyter nbconvert --execute --to notebook --ExecutePreprocessor.timeout=600 --ExecutePreprocessor.kernel_name=python3 --output Workshop_Executed.ipynb Incident_Data_Acquisition_2hr.ipynb
+          python -m jupyter nbconvert --to html --output Workshop_Executed.html Workshop_Executed.ipynb
+      - name: Verify results and record data sources
+        run: |
+          python - <<'PY'
+          import json, os, zipfile
+          from pathlib import Path
+          outputs = Path("workshop_outputs")
+          source = json.loads(Path("Incident_Data_Acquisition_2hr.ipynb").read_text())
+          executed = json.loads(Path("Workshop_Executed.ipynb").read_text())
+          code = [c for c in executed["cells"] if c["cell_type"] == "code"]
+          assert len(code) == sum(c["cell_type"] == "code" for c in source["cells"]) > 0
+          assert all(c["execution_count"] is not None and all(o["output_type"] != "error" for o in c["outputs"]) for c in code)
+          audit = json.loads((outputs / "july_download_audit.json").read_text())
+          assert audit["requested_mode"] == os.environ["WORKSHOP_JULY_MODE"]
+          figures = sorted(outputs.glob("*.png"))
+          assert figures and (outputs / "atlas_july_models.png").is_file()
+          with zipfile.ZipFile("incident_workshop_results.zip") as result:
+              assert result.testzip() is None
+              assert "source_manifest.json" in result.namelist()
+          report = [f"{len(code)} code cells completed without errors; {len(figures)} figures.", "", "July data sources:"]
+          report += [f"- {name}: {entry['source_used']}" for name, entry in audit["providers"].items()]
+          summary = "\n".join(report) + "\n"
+          print(summary)
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
+              f.write(summary)
+          PY
+      - name: Upload the completed workshop
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: toledo-workshop-results
+          path: |
+            Workshop_Executed.ipynb
+            Workshop_Executed.html
+            workshop_outputs/
+          if-no-files-found: error
+          retention-days: 30
