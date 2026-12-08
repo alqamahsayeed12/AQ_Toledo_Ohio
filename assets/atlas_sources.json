@@ -4162,5 +4162,11 @@
   ]
  },
  "july_source": "Great Lakes aerosol and three-model comparison frames from July case grids/records; original regional HRRR 3-D isosurfaces shown on a North America basemap. Perimeters use as-of agency records for fires larger than 500 acres.",
- "oct15_source": "NASA GIBS TEMPO V04 rendered imagery and published layer legends, October 15. Separate from the release."
+ "oct15_source": "NASA GIBS TEMPO V04 rendered imagery and published layer legends, October 15. Separate from the release.",
+ "station_overlay": {
+  "hourly": "atlas_airnow_intervals.csv",
+  "three_hour": "atlas_airnow_three_hour.csv",
+  "source": "AirNow yesterday_pmfine.obs hourly SAMPLE, END HOUR(EST) (fixed UTC\u221205:00).",
+  "rule": "Native GOES nominal hour paired to preceding monitor hour; three-hour windows require three G/K/R concentrations. Triangles include a suspect K/R hour."
+ }
 }
